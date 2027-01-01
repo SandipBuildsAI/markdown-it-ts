@@ -543,11 +543,11 @@ The compact table below reports the synthetic stock subset, a feature-mixed synt
 <!-- perf-auto:native-corpora:start -->
 | Corpus | Chars | TS parse | OX parse | TS parse path | TS render | OX render | TS render path | HTML equal? |
 |:--|---:|---:|---:|:--|---:|---:|:--|:--|
-| synthetic stock-subset (~100k) | 100,126 | 1.0708ms | 0.8093ms | stock-fast | 0.3462ms | 0.7961ms | stock-fast | no |
-| synthetic feature-mixed (~100k) | 100,450 | 4.8223ms | 1.0232ms | general | 4.8344ms | 1.0036ms | token-renderer | no |
-| docs/architecture.md | 6,564 | 0.0755ms | 0.0258ms | general | 0.0879ms | 0.0191ms | token-renderer | no |
-| docs/development.md | 4,756 | 0.0823ms | 0.0277ms | general | 0.0983ms | 0.0218ms | token-renderer | no |
-| docs/security.md | 1,375 | 0.0248ms | 0.0075ms | general | 0.0309ms | 0.0069ms | token-renderer | no |
+| synthetic stock-subset (~100k) | 100,126 | 0.7448ms | 0.7683ms | stock-fast | 0.3662ms | 0.6834ms | stock-fast | no |
+| synthetic feature-mixed (~100k) | 100,450 | 3.6351ms | 1.0297ms | general | 4.5209ms | 0.9154ms | token-renderer | no |
+| docs/architecture.md | 6,564 | 0.0754ms | 0.0269ms | general | 0.0898ms | 0.0197ms | token-renderer | no |
+| docs/development.md | 4,756 | 0.0762ms | 0.0264ms | general | 0.0941ms | 0.0219ms | token-renderer | no |
+| docs/security.md | 1,375 | 0.0230ms | 0.0079ms | general | 0.0283ms | 0.0071ms | token-renderer | no |
 <!-- perf-auto:native-corpora:end -->
 
 No aggregate winner is calculated across corpora. See [the generated report](./docs/perf-latest.md) for every size, per-file real-world results, strategy diagnostics, and the first HTML output difference.
@@ -559,11 +559,11 @@ For the Markstream consumer pipeline, see the [streaming and history restore aud
 In the latest stock-subset snapshot (Node.js version and CPU are recorded in `docs/perf-latest.md`), tuned one-shot parsing compares as follows with upstream markdown-it:
 
 <!-- perf-auto:one-examples:start -->
-- 5,000 chars: 0.0420ms vs 0.1929ms → ~4.6× faster, ~78% less time
-- 20,000 chars: 0.1373ms vs 0.7652ms → ~5.6× faster, ~82% less time
-- 100,000 chars: 0.9160ms vs 4.3062ms → ~4.7× faster, ~79% less time
-- 500,000 chars: 10.19ms vs 28.24ms → ~2.8× faster, ~64% less time
-- 1,000,000 chars: 21.68ms vs 66.50ms → ~3.1× faster, ~67% less time
+- 5,000 chars: 0.0397ms vs 0.1859ms → ~4.7× faster, ~79% less time
+- 20,000 chars: 0.1242ms vs 0.7339ms → ~5.9× faster, ~83% less time
+- 100,000 chars: 0.7739ms vs 3.7701ms → ~4.9× faster, ~79% less time
+- 500,000 chars: 6.2663ms vs 23.53ms → ~3.8× faster, ~73% less time
+- 1,000,000 chars: 15.14ms vs 62.74ms → ~4.1× faster, ~76% less time
 <!-- perf-auto:one-examples:end -->
 
 Tuned stock-subset parser comparison (`markdown-it-ts` best one-shot vs `@ox-content/napi` parse only):
@@ -571,25 +571,25 @@ Tuned stock-subset parser comparison (`markdown-it-ts` best one-shot vs `@ox-con
 This is a best-of S1–S5 result for markdown-it-ts, not a fixed-configuration headline. The `@ox-content/napi` parse-only API returns an AST JSON string; these rows compare native throughput with different schemas and do not include a follow-up `JSON.parse`.
 
 <!-- perf-auto:ox-one:start -->
-- 5,000 chars: 0.0420ms vs 0.0384ms → ~1.1× slower, ~10% more time
-- 20,000 chars: 0.1373ms vs 0.1448ms → ~1.1× faster, ~5% less time
-- 100,000 chars: 0.9160ms vs 0.7608ms → ~1.2× slower, ~20% more time
+- 5,000 chars: 0.0397ms vs 0.0381ms → ~1× slower, ~4% more time
+- 20,000 chars: 0.1242ms vs 0.1455ms → ~1.2× faster, ~15% less time
+- 100,000 chars: 0.7739ms vs 0.7449ms → ~1× slower, ~4% more time
 <!-- perf-auto:ox-one:end -->
 
 If the `@ox-content/napi` AST JSON string is immediately materialized into JavaScript objects:
 
 <!-- perf-auto:ox-json-one:start -->
-- 5,000 chars: 0.0420ms vs 0.1715ms → ~4.1× faster, ~75% less time
-- 20,000 chars: 0.1373ms vs 0.6830ms → ~5× faster, ~80% less time
-- 100,000 chars: 0.9160ms vs 3.3350ms → ~3.6× faster, ~73% less time
+- 5,000 chars: 0.0397ms vs 0.1771ms → ~4.5× faster, ~78% less time
+- 20,000 chars: 0.1242ms vs 0.6949ms → ~5.6× faster, ~82% less time
+- 100,000 chars: 0.7739ms vs 3.4650ms → ~4.5× faster, ~78% less time
 <!-- perf-auto:ox-json-one:end -->
 
 Experimental stock-subset AST JSON output (`parseStockFastAstJson`) compared with `@ox-content/napi` parse-only:
 
 <!-- perf-auto:stock-ast-json:start -->
-- 5,000 chars: 0.0331ms vs 0.0428ms → ~1.3× faster, ~23% less time
-- 20,000 chars: 0.0985ms vs 0.1466ms → ~1.5× faster, ~33% less time
-- 100,000 chars: 0.6205ms vs 0.8475ms → ~1.4× faster, ~27% less time
+- 5,000 chars: 0.0267ms vs 0.0378ms → ~1.4× faster, ~29% less time
+- 20,000 chars: 0.0930ms vs 0.1472ms → ~1.6× faster, ~37% less time
+- 100,000 chars: 0.4488ms vs 0.7760ms → ~1.7× faster, ~42% less time
 <!-- perf-auto:stock-ast-json:end -->
 
 What the specialized native baseline teaches us:
@@ -604,9 +604,9 @@ Specialized stock-subset native render behavior (`markdown-it-ts.render` vs `@ox
 These rows use the default render APIs rather than S1–S5 best-of. They are **not equivalent-output results**: the benchmark records an HTML difference (for example, OX adds heading IDs) and must not be generalized to feature-mixed Markdown.
 
 <!-- perf-auto:render-ox:start -->
-- 5,000 chars: 0.0228ms vs 0.0367ms → ~1.6× faster, ~38% less time
-- 20,000 chars: 0.0700ms vs 0.1393ms → ~2× faster, ~50% less time
-- 100,000 chars: 0.3501ms vs 0.7178ms → ~2.1× faster, ~51% less time
+- 5,000 chars: 0.0228ms vs 0.0341ms → ~1.5× faster, ~33% less time
+- 20,000 chars: 0.0736ms vs 0.1338ms → ~1.8× faster, ~45% less time
+- 100,000 chars: 0.3627ms vs 0.6786ms → ~1.9× faster, ~47% less time
 <!-- perf-auto:render-ox:end -->
 
 Legacy stock-subset summary (tuned parse + default native render):
@@ -614,9 +614,9 @@ Legacy stock-subset summary (tuned parse + default native render):
 <!-- perf-auto:ox-summary:start -->
 | Size | markdown-it-ts parse | @ox-content/napi parse | Parse comparison | markdown-it-ts render | @ox-content/napi render | Render comparison |
 |---:|---:|---:|:--|---:|---:|:--|
-| 5,000 | 0.0420ms | 0.0384ms | ~1.1× slower, ~10% more time | 0.0228ms | 0.0367ms | ~1.6× faster, ~38% less time |
-| 20,000 | 0.1373ms | 0.1448ms | ~1.1× faster, ~5% less time | 0.0700ms | 0.1393ms | ~2× faster, ~50% less time |
-| 100,000 | 0.9160ms | 0.7608ms | ~1.2× slower, ~20% more time | 0.3501ms | 0.7178ms | ~2.1× faster, ~51% less time |
+| 5,000 | 0.0397ms | 0.0381ms | ~1× slower, ~4% more time | 0.0228ms | 0.0341ms | ~1.5× faster, ~33% less time |
+| 20,000 | 0.1242ms | 0.1455ms | ~1.2× faster, ~15% less time | 0.0736ms | 0.1338ms | ~1.8× faster, ~45% less time |
+| 100,000 | 0.7739ms | 0.7449ms | ~1× slower, ~4% more time | 0.3627ms | 0.6786ms | ~1.9× faster, ~47% less time |
 <!-- perf-auto:ox-summary:end -->
 
 ### Non-equivalent stock-subset-only parse / render ranking (5k-200k)
@@ -629,61 +629,61 @@ Parse ranking uses the fastest tuned markdown-it-ts one-shot scenario for each s
 
 | Size | Rank | Library | oneShotMs |
 |---:|---:|---|---:|
-| 5,000 | 1 | @ox-content/napi | 0.0384ms |
-| 5,000 | 2 | markdown-it-ts | 0.0420ms |
-| 5,000 | 3 | markdown-it | 0.1929ms |
-| 5,000 | 4 | markdown-exit | 0.2768ms |
-| 5,000 | 5 | remark | 5.9708ms |
-| 20,000 | 1 | markdown-it-ts | 0.1373ms |
-| 20,000 | 2 | @ox-content/napi | 0.1448ms |
-| 20,000 | 3 | markdown-it | 0.7652ms |
-| 20,000 | 4 | markdown-exit | 1.2544ms |
-| 20,000 | 5 | remark | 25.42ms |
-| 50,000 | 1 | markdown-it-ts | 0.3306ms |
-| 50,000 | 2 | @ox-content/napi | 0.3889ms |
-| 50,000 | 3 | markdown-it | 2.0274ms |
-| 50,000 | 4 | markdown-exit | 2.6818ms |
-| 50,000 | 5 | remark | 71.09ms |
-| 100,000 | 1 | @ox-content/napi | 0.7608ms |
-| 100,000 | 2 | markdown-it-ts | 0.9160ms |
-| 100,000 | 3 | markdown-it | 4.3062ms |
-| 100,000 | 4 | markdown-exit | 5.7330ms |
-| 100,000 | 5 | remark | 160.84ms |
-| 200,000 | 1 | @ox-content/napi | 1.4980ms |
-| 200,000 | 2 | markdown-it-ts | 2.4131ms |
-| 200,000 | 3 | markdown-it | 11.19ms |
-| 200,000 | 4 | markdown-exit | 13.24ms |
-| 200,000 | 5 | remark | 476.34ms |
+| 5,000 | 1 | @ox-content/napi | 0.0381ms |
+| 5,000 | 2 | markdown-it-ts | 0.0397ms |
+| 5,000 | 3 | markdown-it | 0.1859ms |
+| 5,000 | 4 | markdown-exit | 0.2539ms |
+| 5,000 | 5 | remark | 4.7397ms |
+| 20,000 | 1 | markdown-it-ts | 0.1242ms |
+| 20,000 | 2 | @ox-content/napi | 0.1455ms |
+| 20,000 | 3 | markdown-it | 0.7339ms |
+| 20,000 | 4 | markdown-exit | 0.9919ms |
+| 20,000 | 5 | remark | 23.73ms |
+| 50,000 | 1 | markdown-it-ts | 0.3122ms |
+| 50,000 | 2 | @ox-content/napi | 0.3874ms |
+| 50,000 | 3 | markdown-it | 1.8409ms |
+| 50,000 | 4 | markdown-exit | 2.4856ms |
+| 50,000 | 5 | remark | 61.52ms |
+| 100,000 | 1 | @ox-content/napi | 0.7449ms |
+| 100,000 | 2 | markdown-it-ts | 0.7739ms |
+| 100,000 | 3 | markdown-it | 3.7701ms |
+| 100,000 | 4 | markdown-exit | 5.1066ms |
+| 100,000 | 5 | remark | 147.02ms |
+| 200,000 | 1 | @ox-content/napi | 1.4602ms |
+| 200,000 | 2 | markdown-it-ts | 1.8736ms |
+| 200,000 | 3 | markdown-it | 8.5126ms |
+| 200,000 | 4 | markdown-exit | 11.19ms |
+| 200,000 | 5 | remark | 363.37ms |
 
 **Render ranking (parse + HTML output, ms)**
 
 | Size | Rank | Library | renderMs |
 |---:|---:|---|---:|
 | 5,000 | 1 | markdown-it-ts | 0.0228ms |
-| 5,000 | 2 | @ox-content/napi | 0.0367ms |
-| 5,000 | 3 | markdown-it | 0.2444ms |
-| 5,000 | 4 | markdown-exit | 0.3147ms |
-| 5,000 | 5 | remark + rehype | 5.5614ms |
-| 20,000 | 1 | markdown-it-ts | 0.0700ms |
-| 20,000 | 2 | @ox-content/napi | 0.1393ms |
-| 20,000 | 3 | markdown-it | 1.0444ms |
-| 20,000 | 4 | markdown-exit | 1.2578ms |
-| 20,000 | 5 | remark + rehype | 27.93ms |
-| 50,000 | 1 | markdown-it-ts | 0.1714ms |
-| 50,000 | 2 | @ox-content/napi | 0.3238ms |
-| 50,000 | 3 | markdown-it | 2.5245ms |
-| 50,000 | 4 | markdown-exit | 4.9437ms |
-| 50,000 | 5 | remark + rehype | 112.99ms |
-| 100,000 | 1 | markdown-it-ts | 0.3501ms |
-| 100,000 | 2 | @ox-content/napi | 0.7178ms |
-| 100,000 | 3 | markdown-it | 5.3229ms |
-| 100,000 | 4 | markdown-exit | 6.2423ms |
-| 100,000 | 5 | remark + rehype | 171.88ms |
-| 200,000 | 1 | markdown-it-ts | 0.7582ms |
-| 200,000 | 2 | @ox-content/napi | 1.4935ms |
-| 200,000 | 3 | markdown-it | 13.28ms |
-| 200,000 | 4 | markdown-exit | 16.78ms |
-| 200,000 | 5 | remark + rehype | 470.60ms |
+| 5,000 | 2 | @ox-content/napi | 0.0341ms |
+| 5,000 | 3 | markdown-it | 0.2293ms |
+| 5,000 | 4 | markdown-exit | 0.3056ms |
+| 5,000 | 5 | remark + rehype | 4.7799ms |
+| 20,000 | 1 | markdown-it-ts | 0.0736ms |
+| 20,000 | 2 | @ox-content/napi | 0.1338ms |
+| 20,000 | 3 | markdown-it | 0.9139ms |
+| 20,000 | 4 | markdown-exit | 1.1865ms |
+| 20,000 | 5 | remark + rehype | 22.84ms |
+| 50,000 | 1 | markdown-it-ts | 0.1803ms |
+| 50,000 | 2 | @ox-content/napi | 0.3270ms |
+| 50,000 | 3 | markdown-it | 2.3106ms |
+| 50,000 | 4 | markdown-exit | 3.0597ms |
+| 50,000 | 5 | remark + rehype | 69.85ms |
+| 100,000 | 1 | markdown-it-ts | 0.3627ms |
+| 100,000 | 2 | @ox-content/napi | 0.6786ms |
+| 100,000 | 3 | markdown-it | 4.9850ms |
+| 100,000 | 4 | markdown-exit | 6.1802ms |
+| 100,000 | 5 | remark + rehype | 165.15ms |
+| 200,000 | 1 | markdown-it-ts | 0.7114ms |
+| 200,000 | 2 | @ox-content/napi | 1.3579ms |
+| 200,000 | 3 | markdown-it | 11.55ms |
+| 200,000 | 4 | markdown-exit | 14.06ms |
+| 200,000 | 5 | remark + rehype | 503.26ms |
 <!-- perf-auto:ranking-en:end -->
 
 For append-heavy editor or streaming workloads, enable the stream parser or use `StreamBuffer` / `UnboundedBuffer`. These paths are designed to avoid reparsing stable historical text when the input shape is safe for incremental parsing.

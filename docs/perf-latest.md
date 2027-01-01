@@ -2,12 +2,12 @@
 
 ## Environment
 
-- Generated at: 2026-11-20T08:28:08.247Z
-- Node.js: v26.10.0
+- Generated at: 2027-01-01T17:59:41.817Z
+- Node.js: v24.22.2
 - Platform: darwin arm64
 - CPU: Apple M1 Pro
 - CPU count: 10
-- Commit: 8fd30f6d5fd37ff639d180e5498e7536aa9ec566
+- Commit: 146a0cf0a0aa433dbe3a12b5404a36dd8bf1a63a
 
 ## Corpus and comparison policy
 
@@ -30,13 +30,13 @@ This is a specialized fast-path benchmark, not a proxy for general Markdown perf
 
 | Actual chars | TS parse | markdown-it parse | OX parse | TS parse path | TS render | markdown-it render | OX render | TS render path | HTML equal? |
 |---:|---:|---:|---:|:--|---:|---:|---:|:--|:--|
-| 5,011 | 0.0657ms | 0.2756ms | 0.0493ms | stock-fast | 0.0227ms | 0.2422ms | 0.0338ms | stock-fast | no |
-| 20,085 | 0.1535ms | 0.8695ms | 0.1430ms | stock-fast | 0.0720ms | 1.1431ms | 0.1424ms | stock-fast | no |
-| 50,084 | 0.4400ms | 2.3606ms | 0.4151ms | stock-fast | 0.1971ms | 2.5204ms | 0.3467ms | stock-fast | no |
-| 100,126 | 1.0708ms | 5.2026ms | 0.8093ms | stock-fast | 0.3462ms | 5.9262ms | 0.7961ms | stock-fast | no |
-| 200,073 | 1.9779ms | 14.06ms | 1.5654ms | stock-fast | 0.7585ms | 15.82ms | 1.4561ms | stock-fast | no |
-| 500,121 | 14.54ms | 53.08ms | 4.3325ms | stock-fast | 4.8770ms | 63.43ms | 3.9924ms | stock-fast | no |
-| 1,000,068 | 16.86ms | 99.53ms | 9.6890ms | stock-fast | 6.4597ms | 71.54ms | 6.6082ms | stock-fast | no |
+| 5,011 | 0.0480ms | 0.1856ms | 0.0375ms | stock-fast | 0.0224ms | 0.2333ms | 0.0338ms | stock-fast | no |
+| 20,085 | 0.1207ms | 0.7321ms | 0.1475ms | stock-fast | 0.0746ms | 0.9052ms | 0.1349ms | stock-fast | no |
+| 50,084 | 0.3121ms | 1.8237ms | 0.3947ms | stock-fast | 0.1836ms | 2.3264ms | 0.3315ms | stock-fast | no |
+| 100,126 | 0.7448ms | 3.8808ms | 0.7683ms | stock-fast | 0.3662ms | 4.8292ms | 0.6834ms | stock-fast | no |
+| 200,073 | 1.1127ms | 8.1613ms | 1.5175ms | stock-fast | 0.7232ms | 10.46ms | 1.3677ms | stock-fast | no |
+| 500,121 | 4.9323ms | 23.41ms | 3.7766ms | stock-fast | 2.4667ms | 32.58ms | 3.3444ms | stock-fast | no |
+| 1,000,068 | 14.15ms | 56.39ms | 7.3813ms | stock-fast | 5.0418ms | 69.68ms | 6.7069ms | stock-fast | no |
 
 First recorded HTML difference at index 3:
 
@@ -50,11 +50,11 @@ Section text and URLs vary by index to avoid repeated-output cache bias; feature
 
 | Actual chars | TS parse | markdown-it parse | OX parse | TS parse path | TS render | markdown-it render | OX render | TS render path | HTML equal? |
 |---:|---:|---:|---:|:--|---:|---:|---:|:--|:--|
-| 5,193 | 0.2956ms | 0.2978ms | 0.0558ms | general | 0.2750ms | 0.3879ms | 0.0509ms | token-renderer | no |
-| 20,125 | 0.6983ms | 1.0002ms | 0.1984ms | general | 0.9057ms | 1.3727ms | 0.1825ms | token-renderer | no |
-| 50,025 | 1.7825ms | 2.5654ms | 0.4913ms | general | 2.3390ms | 3.4842ms | 0.4387ms | token-renderer | no |
-| 100,450 | 4.8223ms | 5.7567ms | 1.0232ms | general | 4.8344ms | 7.5621ms | 1.0036ms | token-renderer | no |
-| 200,109 | 10.54ms | 12.32ms | 2.0488ms | full-chunk | 13.46ms | 17.45ms | 1.9575ms | token-renderer | no |
+| 5,193 | 0.2314ms | 0.2799ms | 0.0529ms | general | 0.2367ms | 0.3363ms | 0.0484ms | token-renderer | no |
+| 20,125 | 0.6808ms | 0.9922ms | 0.2041ms | general | 0.8277ms | 1.2685ms | 0.1860ms | token-renderer | no |
+| 50,025 | 1.6708ms | 2.4590ms | 0.5354ms | general | 2.0484ms | 3.1614ms | 0.4547ms | token-renderer | no |
+| 100,450 | 3.6351ms | 5.3402ms | 1.0297ms | general | 4.5209ms | 6.7869ms | 0.9154ms | token-renderer | no |
+| 200,109 | 8.8106ms | 10.69ms | 1.9873ms | full-chunk | 10.89ms | 14.10ms | 1.8090ms | token-renderer | no |
 
 First recorded HTML difference at index 3:
 
@@ -67,9 +67,9 @@ Each MIT-licensed document is measured independently; files are not concatenated
 
 | File | Chars | TS parse | markdown-it parse | OX parse | TS parse path | TS render | markdown-it render | OX render | TS render path | HTML equal? |
 |:--|---:|---:|---:|---:|:--|---:|---:|---:|:--|:--|
-| docs/architecture.md | 6,564 | 0.0755ms | 0.1547ms | 0.0258ms | general | 0.0879ms | 0.1541ms | 0.0191ms | token-renderer | no |
-| docs/development.md | 4,756 | 0.0823ms | 0.1607ms | 0.0277ms | general | 0.0983ms | 0.1713ms | 0.0218ms | token-renderer | no |
-| docs/security.md | 1,375 | 0.0248ms | 0.0359ms | 0.0075ms | general | 0.0309ms | 0.0456ms | 0.0069ms | token-renderer | no |
+| docs/architecture.md | 6,564 | 0.0754ms | 0.1243ms | 0.0269ms | general | 0.0898ms | 0.1452ms | 0.0197ms | token-renderer | no |
+| docs/development.md | 4,756 | 0.0762ms | 0.1360ms | 0.0264ms | general | 0.0941ms | 0.1593ms | 0.0219ms | token-renderer | no |
+| docs/security.md | 1,375 | 0.0230ms | 0.0347ms | 0.0079ms | general | 0.0283ms | 0.0426ms | 0.0071ms | token-renderer | no |
 
 Render rows compare each library's native renderer behavior. A `no` in “HTML equal?” means the row must not be described as equivalent-output work; common differences include heading IDs and renderer-specific attributes/tags.
 
@@ -82,49 +82,49 @@ External parser rows use each library's native output shape; this matrix compare
 
 | Size (chars) | S1 one | S2 one | S3 one | S4 one | S5 one | M1 one | E1 one | OX1 one | OXJ one | MM1 one | S1 append(par) | S2 append(par) | S3 append(par) | S4 append(par) | S5 append(par) | M1 append(par) | E1 append(par) | OX1 append(par) | OXJ append(par) | MM1 append(par) | S1 append(line) | S2 append(line) | S3 append(line) | S4 append(line) | S5 append(line) | M1 append(line) | E1 append(line) | OX1 append(line) | OXJ append(line) | MM1 append(line) | S1 replace | S2 replace | S3 replace | S4 replace | S5 replace | M1 replace | E1 replace | OX1 replace | OXJ replace | MM1 replace |
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 5000 | 0.2229ms | 0.1620ms | 0.2406ms | 0.1925ms | 0.0420ms | 0.1929ms | 0.2768ms | **0.0384ms** | 0.1715ms | 4.5080ms | 0.6546ms | 0.3245ms | 0.3451ms | 0.5606ms | 0.1126ms | 0.6095ms | 0.8790ms | **0.0581ms** | 0.1904ms | 14.61ms | 1.7338ms | 0.4116ms | 0.3887ms | 1.5993ms | 0.5811ms | 2.1243ms | 2.4871ms | **0.0919ms** | 0.2314ms | 44.11ms | 0.2097ms | 0.1782ms | 0.2281ms | 0.1945ms | 0.1828ms | 0.2129ms | 0.2899ms | **0.0384ms** | 0.1696ms | 4.7786ms |
-| 20000 | 0.7742ms | 0.6221ms | 0.8940ms | 0.8229ms | **0.1373ms** | 0.7652ms | 1.2544ms | 0.1448ms | 0.6830ms | 21.02ms | 2.6214ms | 1.0898ms | 1.1160ms | 2.7672ms | 0.4487ms | 2.6361ms | 3.6708ms | **0.1802ms** | 0.7142ms | 64.77ms | 7.2113ms | 1.0746ms | 1.2518ms | 7.3466ms | 2.2946ms | 7.7622ms | 11.33ms | **0.2219ms** | 0.7689ms | 192.04ms | 0.7716ms | 0.6474ms | 0.8470ms | 0.7394ms | 0.7208ms | 0.8260ms | 1.1065ms | **0.1432ms** | 0.7893ms | 24.31ms |
-| 50000 | 2.5540ms | 1.6673ms | 1.9346ms | 1.9524ms | **0.3306ms** | 2.0274ms | 2.6818ms | 0.3889ms | 1.6713ms | 48.25ms | 7.2060ms | 2.3314ms | 2.2320ms | 6.7654ms | 1.2361ms | 6.6511ms | 8.9237ms | **0.4147ms** | 1.7300ms | 166.07ms | 19.55ms | 2.5145ms | 2.3734ms | 18.61ms | 3.2581ms | 20.43ms | 23.86ms | **0.4738ms** | 1.7834ms | 451.46ms | 2.2268ms | 1.6192ms | 1.9197ms | 1.9527ms | 1.7109ms | 1.9329ms | 2.7101ms | **0.3632ms** | 1.7769ms | 48.46ms |
-| 100000 | 4.3289ms | 3.6488ms | 4.2933ms | 4.2130ms | 0.9160ms | 4.3062ms | 5.7330ms | **0.7608ms** | 3.3350ms | 100.20ms | 13.58ms | 5.8344ms | 5.3224ms | 15.20ms | 2.4710ms | 13.11ms | 17.35ms | **0.8281ms** | 3.4384ms | 368.20ms | 36.35ms | 5.7345ms | 5.2637ms | 39.19ms | 6.3491ms | 36.69ms | 48.25ms | **0.8786ms** | 3.4664ms | 942.20ms | 4.1431ms | 3.0905ms | 3.9647ms | 4.0516ms | 4.0231ms | 4.1640ms | 5.4182ms | **0.6851ms** | 3.2815ms | 101.54ms |
-| 200000 | 10.05ms | 7.3377ms | 9.3363ms | 9.8018ms | 2.4131ms | 11.19ms | 13.24ms | **1.4980ms** | 6.7640ms | 191.13ms | 28.56ms | 10.95ms | 9.5300ms | 29.19ms | 5.3603ms | 30.20ms | 37.06ms | **1.7139ms** | 6.7646ms | 664.46ms | 76.37ms | 10.05ms | 11.91ms | 82.57ms | 13.95ms | 85.00ms | 101.82ms | **1.7023ms** | 7.1282ms | 2463.78ms | 9.5152ms | 6.9495ms | 7.7163ms | 7.6082ms | 9.4533ms | 7.7267ms | 10.79ms | **1.4839ms** | 7.4405ms | 182.79ms |
-| 500000 | 26.91ms | 20.48ms | 23.94ms | 25.72ms | 10.19ms | 28.24ms | 34.01ms | **3.9096ms** | 16.86ms | - | 76.45ms | 35.77ms | 36.45ms | 76.09ms | 17.78ms | 76.73ms | 102.00ms | **4.7446ms** | 18.46ms | - | 234.41ms | 29.59ms | 29.19ms | 212.51ms | 76.95ms | 226.77ms | 286.64ms | **4.5984ms** | 18.21ms | - | 23.74ms | 22.45ms | 27.82ms | 29.31ms | 26.23ms | 27.70ms | 36.07ms | **3.7374ms** | 16.61ms | - |
-| 1000000 | 52.72ms | 66.79ms | 58.89ms | 65.78ms | 21.68ms | 66.50ms | 72.80ms | **7.3870ms** | 33.97ms | - | 178.48ms | 86.81ms | 79.60ms | 184.31ms | 57.64ms | 297.40ms | 221.62ms | **8.4920ms** | 35.27ms | - | 497.37ms | 67.13ms | 74.16ms | 487.11ms | 104.99ms | 546.34ms | 639.13ms | **8.8207ms** | 34.07ms | - | 52.56ms | 50.90ms | 57.04ms | 52.37ms | 85.09ms | 79.85ms | 68.50ms | **7.3733ms** | 35.70ms | - |
+| 5000 | 0.2039ms | 0.1567ms | 0.1946ms | 0.1889ms | 0.0397ms | 0.1859ms | 0.2539ms | **0.0381ms** | 0.1771ms | 3.7065ms | 0.5958ms | 0.3220ms | 0.2865ms | 0.5692ms | 0.1134ms | 0.5905ms | 0.8066ms | **0.0576ms** | 0.1963ms | 12.28ms | 1.7600ms | 0.4286ms | 0.3649ms | 1.5961ms | 0.5989ms | 1.7470ms | 2.3889ms | **0.0879ms** | 0.2374ms | 35.79ms | 0.2323ms | 0.1762ms | 0.1939ms | 0.1992ms | 0.1880ms | 0.2218ms | 0.2954ms | **0.0377ms** | 0.1759ms | 4.0622ms |
+| 20000 | 0.7468ms | 0.6208ms | 0.7462ms | 0.7419ms | **0.1242ms** | 0.7339ms | 0.9919ms | 0.1455ms | 0.6949ms | 17.64ms | 2.6176ms | 1.0202ms | 1.0293ms | 2.5657ms | 0.4195ms | 2.5456ms | 3.3713ms | **0.1818ms** | 0.7444ms | 57.75ms | 7.3903ms | 1.2290ms | 0.9642ms | 7.0446ms | 2.2970ms | 6.8594ms | 9.3391ms | **0.2232ms** | 0.7853ms | 157.49ms | 0.7431ms | 0.6077ms | 0.7734ms | 0.7382ms | 0.6787ms | 0.7385ms | 1.0060ms | **0.1433ms** | 0.6927ms | 17.66ms |
+| 50000 | 1.9014ms | 1.5169ms | 1.8714ms | 1.8701ms | **0.3122ms** | 1.8409ms | 2.4856ms | 0.3874ms | 1.7453ms | 44.78ms | 6.6026ms | 2.1616ms | 2.1580ms | 6.6127ms | 1.1349ms | 6.4187ms | 8.6750ms | **0.4309ms** | 1.7770ms | 144.34ms | 17.71ms | 2.2646ms | 2.3857ms | 17.63ms | 3.0367ms | 17.04ms | 23.41ms | **0.4731ms** | 1.8258ms | 395.91ms | 1.8828ms | 1.4741ms | 1.8989ms | 1.8237ms | 1.6895ms | 1.8741ms | 2.4529ms | **0.4020ms** | 1.7273ms | 41.98ms |
+| 100000 | 3.9260ms | 3.1021ms | 3.8513ms | 3.8606ms | 0.7739ms | 3.7701ms | 5.1066ms | **0.7449ms** | 3.4650ms | 89.63ms | 13.33ms | 5.1587ms | 4.5302ms | 13.24ms | 2.1485ms | 12.86ms | 17.00ms | **0.8181ms** | 3.5363ms | 303.87ms | 36.24ms | 4.8101ms | 4.4627ms | 36.00ms | 7.8020ms | 34.92ms | 47.19ms | **0.8969ms** | 3.6543ms | 842.93ms | 3.9553ms | 2.9490ms | 3.8409ms | 7.9871ms | 3.8575ms | 3.6636ms | 4.9076ms | **0.7422ms** | 3.4676ms | 93.33ms |
+| 200000 | 8.1019ms | 6.6686ms | 8.2544ms | 8.3298ms | 1.8736ms | 8.5126ms | 11.19ms | **1.4602ms** | 6.9134ms | 178.21ms | 27.04ms | 10.93ms | 10.17ms | 26.95ms | 5.3313ms | 27.27ms | 35.65ms | **1.7064ms** | 7.0887ms | 615.78ms | 75.43ms | 10.22ms | 10.44ms | 72.22ms | 13.20ms | 70.11ms | 96.14ms | **1.7175ms** | 7.0663ms | 1695.43ms | 8.1010ms | 7.0628ms | 8.1756ms | 7.8115ms | 9.0116ms | 7.7448ms | 10.45ms | **1.4833ms** | 6.8221ms | 198.89ms |
+| 500000 | 24.15ms | 21.71ms | 23.54ms | 23.53ms | 6.2663ms | 23.53ms | 29.98ms | **3.7689ms** | 17.17ms | - | 67.93ms | 39.34ms | 29.35ms | 67.64ms | 14.39ms | 74.96ms | 104.36ms | **4.3556ms** | 18.16ms | - | 192.34ms | 29.62ms | 30.24ms | 191.13ms | 60.25ms | 212.04ms | 259.77ms | **4.6964ms** | 18.04ms | - | 21.80ms | 19.68ms | 20.93ms | 25.48ms | 26.95ms | 20.62ms | 32.16ms | **3.7374ms** | 16.94ms | - |
+| 1000000 | 55.07ms | 52.87ms | 48.55ms | 50.75ms | 15.14ms | 62.74ms | 65.42ms | **7.4066ms** | 33.92ms | - | 148.24ms | 77.06ms | 75.60ms | 151.01ms | 35.93ms | 157.98ms | 237.33ms | **8.6241ms** | 37.37ms | - | 439.55ms | 60.01ms | 60.99ms | 423.73ms | 110.70ms | 449.87ms | 555.51ms | **8.8687ms** | 37.36ms | - | 51.71ms | 49.72ms | 48.46ms | 52.03ms | 63.32ms | 53.77ms | 66.05ms | **7.4043ms** | 35.19ms | - |
 
 Best markdown-it-ts configuration (one-shot) per size:
-- 5000: S5 0.0420ms (stream OFF, chunk OFF)
-- 20000: S5 0.1373ms (stream OFF, chunk OFF)
-- 50000: S5 0.3306ms (stream OFF, chunk OFF)
-- 100000: S5 0.9160ms (stream OFF, chunk OFF)
-- 200000: S5 2.4131ms (stream OFF, chunk OFF)
-- 500000: S5 10.19ms (stream OFF, chunk OFF)
-- 1000000: S5 21.68ms (stream OFF, chunk OFF)
+- 5000: S5 0.0397ms (stream OFF, chunk OFF)
+- 20000: S5 0.1242ms (stream OFF, chunk OFF)
+- 50000: S5 0.3122ms (stream OFF, chunk OFF)
+- 100000: S5 0.7739ms (stream OFF, chunk OFF)
+- 200000: S5 1.8736ms (stream OFF, chunk OFF)
+- 500000: S5 6.2663ms (stream OFF, chunk OFF)
+- 1000000: S5 15.14ms (stream OFF, chunk OFF)
 
 Best markdown-it-ts configuration (append workload) per size:
-- 5000: S5 0.1126ms (stream OFF, chunk OFF)
-- 20000: S5 0.4487ms (stream OFF, chunk OFF)
-- 50000: S5 1.2361ms (stream OFF, chunk OFF)
-- 100000: S5 2.4710ms (stream OFF, chunk OFF)
-- 200000: S5 5.3603ms (stream OFF, chunk OFF)
-- 500000: S5 17.78ms (stream OFF, chunk OFF)
-- 1000000: S5 57.64ms (stream OFF, chunk OFF)
+- 5000: S5 0.1134ms (stream OFF, chunk OFF)
+- 20000: S5 0.4195ms (stream OFF, chunk OFF)
+- 50000: S5 1.1349ms (stream OFF, chunk OFF)
+- 100000: S5 2.1485ms (stream OFF, chunk OFF)
+- 200000: S5 5.3313ms (stream OFF, chunk OFF)
+- 500000: S5 14.39ms (stream OFF, chunk OFF)
+- 1000000: S5 35.93ms (stream OFF, chunk OFF)
 
 Best markdown-it-ts configuration (line-append workload) per size:
-- 5000: S3 0.3887ms (stream ON, cache ON, chunk ON)
-- 20000: S2 1.0746ms (stream ON, cache ON, chunk OFF)
-- 50000: S3 2.3734ms (stream ON, cache ON, chunk ON)
-- 100000: S3 5.2637ms (stream ON, cache ON, chunk ON)
-- 200000: S2 10.05ms (stream ON, cache ON, chunk OFF)
-- 500000: S3 29.19ms (stream ON, cache ON, chunk ON)
-- 1000000: S2 67.13ms (stream ON, cache ON, chunk OFF)
+- 5000: S3 0.3649ms (stream ON, cache ON, chunk ON)
+- 20000: S3 0.9642ms (stream ON, cache ON, chunk ON)
+- 50000: S2 2.2646ms (stream ON, cache ON, chunk OFF)
+- 100000: S3 4.4627ms (stream ON, cache ON, chunk ON)
+- 200000: S2 10.22ms (stream ON, cache ON, chunk OFF)
+- 500000: S2 29.62ms (stream ON, cache ON, chunk OFF)
+- 1000000: S2 60.01ms (stream ON, cache ON, chunk OFF)
 
 Best markdown-it-ts configuration (replace-paragraph workload) per size:
-- 5000: S2 0.1782ms (stream ON, cache ON, chunk OFF)
-- 20000: S2 0.6474ms (stream ON, cache ON, chunk OFF)
-- 50000: S2 1.6192ms (stream ON, cache ON, chunk OFF)
-- 100000: S2 3.0905ms (stream ON, cache ON, chunk OFF)
-- 200000: S2 6.9495ms (stream ON, cache ON, chunk OFF)
-- 500000: S2 22.45ms (stream ON, cache ON, chunk OFF)
-- 1000000: S2 50.90ms (stream ON, cache ON, chunk OFF)
+- 5000: S2 0.1762ms (stream ON, cache ON, chunk OFF)
+- 20000: S2 0.6077ms (stream ON, cache ON, chunk OFF)
+- 50000: S2 1.4741ms (stream ON, cache ON, chunk OFF)
+- 100000: S2 2.9490ms (stream ON, cache ON, chunk OFF)
+- 200000: S2 7.0628ms (stream ON, cache ON, chunk OFF)
+- 500000: S2 19.68ms (stream ON, cache ON, chunk OFF)
+- 1000000: S3 48.46ms (stream ON, cache ON, chunk ON)
 
 markdown-it-ts tuning recommendations (by majority across sizes):
 - One-shot: S5(7)
@@ -140,75 +140,75 @@ It is intentionally a full render-API benchmark (`parse + render`), not a render
 
 | Size (chars) | markdown-it-ts.render | markdown-it-ts.renderAsync | markdown-it.render | @ox-content/napi | micromark | remark+rehype | markdown-exit |
 |---:|---:|---:|---:|---:|---:|---:|---:|
-| 5000 | 0.0228ms | 0.0187ms | 0.2444ms | 0.0367ms | 4.5397ms | 5.5614ms | 0.3147ms |
-| 20000 | 0.0700ms | 0.0699ms | 1.0444ms | 0.1393ms | 21.84ms | 27.93ms | 1.2578ms |
-| 50000 | 0.1714ms | 0.1793ms | 2.5245ms | 0.3238ms | 57.92ms | 112.99ms | 4.9437ms |
-| 100000 | 0.3501ms | 0.3861ms | 5.3229ms | 0.7178ms | 142.23ms | 171.88ms | 6.2423ms |
-| 200000 | 0.7582ms | 0.6843ms | 13.28ms | 1.4935ms | 224.32ms | 470.60ms | 16.78ms |
-| 500000 | 2.3783ms | 2.2868ms | 38.97ms | 3.4163ms | - | - | 46.58ms |
-| 1000000 | 5.0054ms | 5.4347ms | 73.92ms | 7.8569ms | - | - | 114.29ms |
+| 5000 | 0.0228ms | 0.0195ms | 0.2293ms | 0.0341ms | 3.9264ms | 4.7799ms | 0.3056ms |
+| 20000 | 0.0736ms | 0.0755ms | 0.9139ms | 0.1338ms | 18.50ms | 22.84ms | 1.1865ms |
+| 50000 | 0.1803ms | 0.1811ms | 2.3106ms | 0.3270ms | 52.54ms | 69.85ms | 3.0597ms |
+| 100000 | 0.3627ms | 0.3594ms | 4.9850ms | 0.6786ms | 111.62ms | 165.15ms | 6.1802ms |
+| 200000 | 0.7114ms | 0.7166ms | 11.55ms | 1.3579ms | 234.38ms | 503.26ms | 14.06ms |
+| 500000 | 2.5187ms | 2.4495ms | 33.66ms | 3.3647ms | - | - | 41.34ms |
+| 1000000 | 4.9457ms | 5.0383ms | 71.01ms | 6.6600ms | - | - | 84.91ms |
 
 Render vs markdown-it:
-- 5,000 chars: 0.0228ms vs 0.2444ms → 10.70× faster
-- 20,000 chars: 0.0700ms vs 1.0444ms → 14.92× faster
-- 50,000 chars: 0.1714ms vs 2.5245ms → 14.73× faster
-- 100,000 chars: 0.3501ms vs 5.3229ms → 15.20× faster
-- 200,000 chars: 0.7582ms vs 13.28ms → 17.52× faster
-- 500,000 chars: 2.3783ms vs 38.97ms → 16.39× faster
-- 1,000,000 chars: 5.0054ms vs 73.92ms → 14.77× faster
+- 5,000 chars: 0.0228ms vs 0.2293ms → 10.07× faster
+- 20,000 chars: 0.0736ms vs 0.9139ms → 12.41× faster
+- 50,000 chars: 0.1803ms vs 2.3106ms → 12.82× faster
+- 100,000 chars: 0.3627ms vs 4.9850ms → 13.74× faster
+- 200,000 chars: 0.7114ms vs 11.55ms → 16.24× faster
+- 500,000 chars: 2.5187ms vs 33.66ms → 13.37× faster
+- 1,000,000 chars: 4.9457ms vs 71.01ms → 14.36× faster
 
 Render vs @ox-content/napi:
-- 5,000 chars: 0.0228ms vs 0.0367ms → 1.61× faster, 37.7% less time
-- 20,000 chars: 0.0700ms vs 0.1393ms → 1.99× faster, 49.8% less time
-- 50,000 chars: 0.1714ms vs 0.3238ms → 1.89× faster, 47.1% less time
-- 100,000 chars: 0.3501ms vs 0.7178ms → 2.05× faster, 51.2% less time
-- 200,000 chars: 0.7582ms vs 1.4935ms → 1.97× faster, 49.2% less time
-- 500,000 chars: 2.3783ms vs 3.4163ms → 1.44× faster, 30.4% less time
-- 1,000,000 chars: 5.0054ms vs 7.8569ms → 1.57× faster, 36.3% less time
+- 5,000 chars: 0.0228ms vs 0.0341ms → 1.5× faster, 33.1% less time
+- 20,000 chars: 0.0736ms vs 0.1338ms → 1.82× faster, 45% less time
+- 50,000 chars: 0.1803ms vs 0.3270ms → 1.81× faster, 44.9% less time
+- 100,000 chars: 0.3627ms vs 0.6786ms → 1.87× faster, 46.5% less time
+- 200,000 chars: 0.7114ms vs 1.3579ms → 1.91× faster, 47.6% less time
+- 500,000 chars: 2.5187ms vs 3.3647ms → 1.34× faster, 25.1% less time
+- 1,000,000 chars: 4.9457ms vs 6.6600ms → 1.35× faster, 25.7% less time
 
 RenderAsync vs @ox-content/napi:
-- 5,000 chars: 0.0187ms vs 0.0367ms → 1.96× faster, 48.9% less time
-- 20,000 chars: 0.0699ms vs 0.1393ms → 1.99× faster, 49.8% less time
-- 50,000 chars: 0.1793ms vs 0.3238ms → 1.81× faster, 44.6% less time
-- 100,000 chars: 0.3861ms vs 0.7178ms → 1.86× faster, 46.2% less time
-- 200,000 chars: 0.6843ms vs 1.4935ms → 2.18× faster, 54.2% less time
-- 500,000 chars: 2.2868ms vs 3.4163ms → 1.49× faster, 33.1% less time
-- 1,000,000 chars: 5.4347ms vs 7.8569ms → 1.45× faster, 30.8% less time
+- 5,000 chars: 0.0195ms vs 0.0341ms → 1.75× faster, 42.7% less time
+- 20,000 chars: 0.0755ms vs 0.1338ms → 1.77× faster, 43.6% less time
+- 50,000 chars: 0.1811ms vs 0.3270ms → 1.81× faster, 44.6% less time
+- 100,000 chars: 0.3594ms vs 0.6786ms → 1.89× faster, 47% less time
+- 200,000 chars: 0.7166ms vs 1.3579ms → 1.89× faster, 47.2% less time
+- 500,000 chars: 2.4495ms vs 3.3647ms → 1.37× faster, 27.2% less time
+- 1,000,000 chars: 5.0383ms vs 6.6600ms → 1.32× faster, 24.3% less time
 
 Render vs micromark:
-- 5,000 chars: 0.0228ms vs 4.5397ms → 198.81× faster
-- 20,000 chars: 0.0700ms vs 21.84ms → 312.04× faster
-- 50,000 chars: 0.1714ms vs 57.92ms → 337.85× faster
-- 100,000 chars: 0.3501ms vs 142.23ms → 406.21× faster
-- 200,000 chars: 0.7582ms vs 224.32ms → 295.85× faster
+- 5,000 chars: 0.0228ms vs 3.9264ms → 172.42× faster
+- 20,000 chars: 0.0736ms vs 18.50ms → 251.25× faster
+- 50,000 chars: 0.1803ms vs 52.54ms → 291.38× faster
+- 100,000 chars: 0.3627ms vs 111.62ms → 307.72× faster
+- 200,000 chars: 0.7114ms vs 234.38ms → 329.49× faster
 
 Render vs remark+rehype:
-- 5,000 chars: 0.0228ms vs 5.5614ms → 243.55× faster
-- 20,000 chars: 0.0700ms vs 27.93ms → 399.11× faster
-- 50,000 chars: 0.1714ms vs 112.99ms → 659.08× faster
-- 100,000 chars: 0.3501ms vs 171.88ms → 490.87× faster
-- 200,000 chars: 0.7582ms vs 470.60ms → 620.67× faster
+- 5,000 chars: 0.0228ms vs 4.7799ms → 209.90× faster
+- 20,000 chars: 0.0736ms vs 22.84ms → 310.19× faster
+- 50,000 chars: 0.1803ms vs 69.85ms → 387.39× faster
+- 100,000 chars: 0.3627ms vs 165.15ms → 455.28× faster
+- 200,000 chars: 0.7114ms vs 503.26ms → 707.46× faster
 
 Render vs markdown-exit:
-- 5,000 chars: 0.0228ms vs 0.3147ms → 13.78× faster
-- 20,000 chars: 0.0700ms vs 1.2578ms → 17.98× faster
-- 50,000 chars: 0.1714ms vs 4.9437ms → 28.84× faster
-- 100,000 chars: 0.3501ms vs 6.2423ms → 17.83× faster
-- 200,000 chars: 0.7582ms vs 16.78ms → 22.13× faster
-- 500,000 chars: 2.3783ms vs 46.58ms → 19.59× faster
-- 1,000,000 chars: 5.0054ms vs 114.29ms → 22.83× faster
+- 5,000 chars: 0.0228ms vs 0.3056ms → 13.42× faster
+- 20,000 chars: 0.0736ms vs 1.1865ms → 16.12× faster
+- 50,000 chars: 0.1803ms vs 3.0597ms → 16.97× faster
+- 100,000 chars: 0.3627ms vs 6.1802ms → 17.04× faster
+- 200,000 chars: 0.7114ms vs 14.06ms → 19.76× faster
+- 500,000 chars: 2.5187ms vs 41.34ms → 16.41× faster
+- 1,000,000 chars: 4.9457ms vs 84.91ms → 17.17× faster
 
 ## Tuned / best-of markdown-it-ts vs markdown-it (stock subset)
 
 | Size (chars) | TS best one | Baseline one | One comparison | TS best append | Baseline append | Append comparison | TS scenario (one/append) |
 |---:|---:|---:|:--|---:|---:|:--|:--|
-| 5000 | 0.0420ms | 0.1929ms | 4.59× faster, 78.2% less time | 0.1126ms | 0.6095ms | 5.41× faster, 81.5% less time | S5/S5 |
-| 20000 | 0.1373ms | 0.7652ms | 5.57× faster, 82.1% less time | 0.4487ms | 2.6361ms | 5.88× faster, 83% less time | S5/S5 |
-| 50000 | 0.3306ms | 2.0274ms | 6.13× faster, 83.7% less time | 1.2361ms | 6.6511ms | 5.38× faster, 81.4% less time | S5/S5 |
-| 100000 | 0.9160ms | 4.3062ms | 4.7× faster, 78.7% less time | 2.4710ms | 13.11ms | 5.3× faster, 81.1% less time | S5/S5 |
-| 200000 | 2.4131ms | 11.19ms | 4.64× faster, 78.4% less time | 5.3603ms | 30.20ms | 5.63× faster, 82.2% less time | S5/S5 |
-| 500000 | 10.19ms | 28.24ms | 2.77× faster, 63.9% less time | 17.78ms | 76.73ms | 4.31× faster, 76.8% less time | S5/S5 |
-| 1000000 | 21.68ms | 66.50ms | 3.07× faster, 67.4% less time | 57.64ms | 297.40ms | 5.16× faster, 80.6% less time | S5/S5 |
+| 5000 | 0.0397ms | 0.1859ms | 4.68× faster, 78.7% less time | 0.1134ms | 0.5905ms | 5.21× faster, 80.8% less time | S5/S5 |
+| 20000 | 0.1242ms | 0.7339ms | 5.91× faster, 83.1% less time | 0.4195ms | 2.5456ms | 6.07× faster, 83.5% less time | S5/S5 |
+| 50000 | 0.3122ms | 1.8409ms | 5.9× faster, 83% less time | 1.1349ms | 6.4187ms | 5.66× faster, 82.3% less time | S5/S5 |
+| 100000 | 0.7739ms | 3.7701ms | 4.87× faster, 79.5% less time | 2.1485ms | 12.86ms | 5.99× faster, 83.3% less time | S5/S5 |
+| 200000 | 1.8736ms | 8.5126ms | 4.54× faster, 78% less time | 5.3313ms | 27.27ms | 5.11× faster, 80.4% less time | S5/S5 |
+| 500000 | 6.2663ms | 23.53ms | 3.75× faster, 73.4% less time | 14.39ms | 74.96ms | 5.21× faster, 80.8% less time | S5/S5 |
+| 1000000 | 15.14ms | 62.74ms | 4.15× faster, 75.9% less time | 35.93ms | 157.98ms | 4.4× faster, 77.3% less time | S5/S5 |
 
 - Comparison columns are written from markdown-it-ts against the markdown-it baseline.
 - `faster / less time` is better; if a future run regresses, the wording will flip to `slower / more time`.
@@ -219,13 +219,13 @@ Note: the @ox-content/napi parse-only API returns an AST JSON string; these pars
 
 | Size (chars) | TS best one | @ox-content/napi one | One comparison | TS best append | @ox-content/napi append | Append comparison | TS scenario (one/append) |
 |---:|---:|---:|:--|---:|---:|:--|:--|
-| 5000 | 0.0420ms | 0.0384ms | 1.1× slower, 9.6% more time | 0.1126ms | 0.0581ms | 1.94× slower, 93.8% more time | S5/S5 |
-| 20000 | 0.1373ms | 0.1448ms | 1.05× faster, 5.1% less time | 0.4487ms | 0.1802ms | 2.49× slower, 149% more time | S5/S5 |
-| 50000 | 0.3306ms | 0.3889ms | 1.18× faster, 15% less time | 1.2361ms | 0.4147ms | 2.98× slower, 198.1% more time | S5/S5 |
-| 100000 | 0.9160ms | 0.7608ms | 1.2× slower, 20.4% more time | 2.4710ms | 0.8281ms | 2.98× slower, 198.4% more time | S5/S5 |
-| 200000 | 2.4131ms | 1.4980ms | 1.61× slower, 61.1% more time | 5.3603ms | 1.7139ms | 3.13× slower, 212.7% more time | S5/S5 |
-| 500000 | 10.19ms | 3.9096ms | 2.61× slower, 160.6% more time | 17.78ms | 4.7446ms | 3.75× slower, 274.8% more time | S5/S5 |
-| 1000000 | 21.68ms | 7.3870ms | 2.94× slower, 193.5% more time | 57.64ms | 8.4920ms | 6.79× slower, 578.8% more time | S5/S5 |
+| 5000 | 0.0397ms | 0.0381ms | 1.04× slower, 4.2% more time | 0.1134ms | 0.0576ms | 1.97× slower, 96.7% more time | S5/S5 |
+| 20000 | 0.1242ms | 0.1455ms | 1.17× faster, 14.7% less time | 0.4195ms | 0.1818ms | 2.31× slower, 130.7% more time | S5/S5 |
+| 50000 | 0.3122ms | 0.3874ms | 1.24× faster, 19.4% less time | 1.1349ms | 0.4309ms | 2.63× slower, 163.4% more time | S5/S5 |
+| 100000 | 0.7739ms | 0.7449ms | 1.04× slower, 3.9% more time | 2.1485ms | 0.8181ms | 2.63× slower, 162.6% more time | S5/S5 |
+| 200000 | 1.8736ms | 1.4602ms | 1.28× slower, 28.3% more time | 5.3313ms | 1.7064ms | 3.12× slower, 212.4% more time | S5/S5 |
+| 500000 | 6.2663ms | 3.7689ms | 1.66× slower, 66.3% more time | 14.39ms | 4.3556ms | 3.3× slower, 230.5% more time | S5/S5 |
+| 1000000 | 15.14ms | 7.4066ms | 2.04× slower, 104.3% more time | 35.93ms | 8.6241ms | 4.17× slower, 316.6% more time | S5/S5 |
 
 - Append comparison uses markdown-it-ts stream append fast paths against @ox-content/napi incremental parser appends.
 
@@ -233,13 +233,13 @@ If the @ox-content/napi AST JSON string is parsed into JavaScript objects immedi
 
 | Size (chars) | TS best one | @ox-content/napi parse + JSON.parse | One comparison |
 |---:|---:|---:|:--|
-| 5000 | 0.0420ms | 0.1715ms | 4.08× faster, 75.5% less time |
-| 20000 | 0.1373ms | 0.6830ms | 4.97× faster, 79.9% less time |
-| 50000 | 0.3306ms | 1.6713ms | 5.06× faster, 80.2% less time |
-| 100000 | 0.9160ms | 3.3350ms | 3.64× faster, 72.5% less time |
-| 200000 | 2.4131ms | 6.7640ms | 2.8× faster, 64.3% less time |
-| 500000 | 10.19ms | 16.86ms | 1.65× faster, 39.6% less time |
-| 1000000 | 21.68ms | 33.97ms | 1.57× faster, 36.2% less time |
+| 5000 | 0.0397ms | 0.1771ms | 4.46× faster, 77.6% less time |
+| 20000 | 0.1242ms | 0.6949ms | 5.6× faster, 82.1% less time |
+| 50000 | 0.3122ms | 1.7453ms | 5.59× faster, 82.1% less time |
+| 100000 | 0.7739ms | 3.4650ms | 4.48× faster, 77.7% less time |
+| 200000 | 1.8736ms | 6.9134ms | 3.69× faster, 72.9% less time |
+| 500000 | 6.2663ms | 17.17ms | 2.74× faster, 63.5% less time |
+| 1000000 | 15.14ms | 33.92ms | 2.24× faster, 55.4% less time |
 
 ## Equivalent-output stock-subset AST JSON
 
@@ -247,13 +247,13 @@ This is not the default markdown-it-compatible `Token[]` API. Before timing, the
 
 | Size (chars) | markdown-it-ts stock AST JSON | @ox-content/napi parse | TS vs ox | @ox-content/napi parse + JSON.parse |
 |---:|---:|---:|:--|---:|
-| 5000 | 0.0331ms | 0.0428ms | 1.29× faster, 22.5% less time | 0.1762ms |
-| 20000 | 0.0985ms | 0.1466ms | 1.49× faster, 32.8% less time | 0.6904ms |
-| 50000 | 0.2404ms | 0.4451ms | 1.85× faster, 46% less time | 1.9215ms |
-| 100000 | 0.6205ms | 0.8475ms | 1.37× faster, 26.8% less time | 3.4679ms |
-| 200000 | 1.1635ms | 1.5600ms | 1.34× faster, 25.4% less time | 7.3540ms |
-| 500000 | 2.3923ms | 4.3276ms | 1.81× faster, 44.7% less time | 19.12ms |
-| 1000000 | 8.7291ms | 7.9661ms | 1.1× slower, 9.6% more time | 55.97ms |
+| 5000 | 0.0267ms | 0.0378ms | 1.42× faster, 29.4% less time | 0.1807ms |
+| 20000 | 0.0930ms | 0.1472ms | 1.58× faster, 36.8% less time | 0.7170ms |
+| 50000 | 0.2241ms | 0.4060ms | 1.81× faster, 44.8% less time | 1.7942ms |
+| 100000 | 0.4488ms | 0.7760ms | 1.73× faster, 42.2% less time | 3.5576ms |
+| 200000 | 0.9626ms | 1.9216ms | 2× faster, 49.9% less time | 7.1026ms |
+| 500000 | 2.1739ms | 3.7538ms | 1.73× faster, 42.1% less time | 17.67ms |
+| 1000000 | 4.9562ms | 7.4457ms | 1.5× faster, 33.4% less time | 34.75ms |
 
 
 ### Diagnostic: Chunk Info (if chunked)
@@ -276,46 +276,46 @@ Cold-start parses instantiate a new parser and run once with no warmup. Hot pars
 
 | Impl | Cold | Hot |
 |:--|---:|---:|
-| @ox-content/napi (parse + JSON.parse) | 0.1975ms | 0.1679ms |
-| @ox-content/napi (parse only) | 0.0409ms | 0.0370ms |
-| markdown-exit | 0.7719ms | 0.7435ms |
-| markdown-it (baseline) | 0.2317ms | 0.2075ms |
-| markdown-it-ts (stream+chunk) | 0.2985ms | 0.1872ms |
-| micromark (parse only) | 4.4778ms | 4.3070ms |
-| remark (parse only) | 4.5897ms | 4.6539ms |
+| @ox-content/napi (parse + JSON.parse) | 0.2279ms | 0.1946ms |
+| @ox-content/napi (parse only) | 0.0524ms | 0.0374ms |
+| markdown-exit | 0.7000ms | 0.6611ms |
+| markdown-it (baseline) | 0.2160ms | 0.1804ms |
+| markdown-it-ts (stream+chunk) | 0.2328ms | 0.1912ms |
+| micromark (parse only) | 3.6689ms | 3.7033ms |
+| remark (parse only) | 4.4825ms | 4.3811ms |
 
 #### 20,000 chars
 
 | Impl | Cold | Hot |
 |:--|---:|---:|
-| @ox-content/napi (parse + JSON.parse) | 0.6830ms | 0.6598ms |
-| @ox-content/napi (parse only) | 0.1418ms | 0.1420ms |
-| markdown-exit | 1.8945ms | 1.3872ms |
-| markdown-it (baseline) | 0.8566ms | 0.8741ms |
-| markdown-it-ts (stream+chunk) | 0.8076ms | 0.7676ms |
-| micromark (parse only) | 16.39ms | 18.35ms |
-| remark (parse only) | 23.73ms | 23.32ms |
+| @ox-content/napi (parse + JSON.parse) | 0.6869ms | 0.7162ms |
+| @ox-content/napi (parse only) | 0.1450ms | 0.1506ms |
+| markdown-exit | 1.1619ms | 1.1833ms |
+| markdown-it (baseline) | 0.7980ms | 0.7167ms |
+| markdown-it-ts (stream+chunk) | 0.8368ms | 0.7767ms |
+| micromark (parse only) | 14.80ms | 15.93ms |
+| remark (parse only) | 18.67ms | 19.36ms |
 
 #### 50,000 chars
 
 | Impl | Cold | Hot |
 |:--|---:|---:|
-| @ox-content/napi (parse + JSON.parse) | 1.6948ms | 1.6401ms |
-| @ox-content/napi (parse only) | 0.3768ms | 0.3864ms |
-| markdown-exit | 3.4235ms | 2.8741ms |
-| markdown-it (baseline) | 2.0181ms | 2.0316ms |
-| markdown-it-ts (stream+chunk) | 1.8795ms | 2.1634ms |
-| micromark (parse only) | 61.30ms | 49.31ms |
-| remark (parse only) | 63.92ms | 68.86ms |
+| @ox-content/napi (parse + JSON.parse) | 1.7808ms | 1.7572ms |
+| @ox-content/napi (parse only) | 0.3977ms | 0.3993ms |
+| markdown-exit | 2.4565ms | 2.5744ms |
+| markdown-it (baseline) | 1.8101ms | 1.8876ms |
+| markdown-it-ts (stream+chunk) | 1.9247ms | 1.9869ms |
+| micromark (parse only) | 41.76ms | 45.12ms |
+| remark (parse only) | 64.30ms | 63.53ms |
 
 #### 100,000 chars
 
 | Impl | Cold | Hot |
 |:--|---:|---:|
-| @ox-content/napi (parse + JSON.parse) | 3.2653ms | 3.4952ms |
-| @ox-content/napi (parse only) | 0.7884ms | 0.8113ms |
-| markdown-exit | 5.5922ms | 6.1902ms |
-| markdown-it (baseline) | 4.5445ms | 4.9003ms |
-| markdown-it-ts (stream+chunk) | 3.8121ms | 4.6849ms |
-| micromark (parse only) | 100.46ms | 101.52ms |
-| remark (parse only) | 175.72ms | 190.33ms |
+| @ox-content/napi (parse + JSON.parse) | 3.5138ms | 3.5212ms |
+| @ox-content/napi (parse only) | 0.8278ms | 0.7665ms |
+| markdown-exit | 6.3383ms | 5.0663ms |
+| markdown-it (baseline) | 3.5637ms | 3.8190ms |
+| markdown-it-ts (stream+chunk) | 3.7316ms | 3.9540ms |
+| micromark (parse only) | 90.48ms | 92.72ms |
+| remark (parse only) | 147.98ms | 144.66ms |

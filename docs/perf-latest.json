@@ -1,27 +1,27 @@
 {
   "benchmarkVersion": 7,
-  "benchmarkFingerprint": "2938e739a82e8e82c7a2b81ebf54dc968c4044272e419e2713eaa742f1fd06c6",
-  "reportSha256": "0d83666085e75c54a7686a999004953190e46b35e2c7fae59a614c3a61197978",
-  "generatedAt": "2026-11-20T08:28:08.247Z",
-  "node": "v26.10.0",
-  "gitSha": "8fd30f6",
+  "benchmarkFingerprint": "1ba6dd90c80fd1d173e75733871f4f8ef35995d9bb320933cc036847b1b46327",
+  "reportSha256": "229ce0262659079c1bcff85c18f5af5b4470ed7a5142ed1b3fb4ade649dfb5e7",
+  "generatedAt": "2027-01-01T17:59:41.817Z",
+  "node": "v24.22.2",
+  "gitSha": "146a0cf",
   "environment": {
-    "generatedAt": "2026-11-20T08:28:08.247Z",
-    "node": "v26.10.0",
+    "generatedAt": "2027-01-01T17:59:41.817Z",
+    "node": "v24.22.2",
     "platform": "darwin arm64",
     "cpu": "Apple M1 Pro",
     "cpuCount": 10,
-    "commit": "8fd30f6d5fd37ff639d180e5498e7536aa9ec566"
+    "commit": "146a0cf0a0aa433dbe3a12b5404a36dd8bf1a63a"
   },
   "results": [
     {
       "size": 5000,
       "scenario": "S1",
       "label": "stream ON, cache OFF, chunk ON",
-      "oneShotMs": 0.22292638333333295,
-      "appendWorkloadMs": 0.6545520000000191,
-      "appendLineMs": 1.733780749999994,
-      "replaceParagraphMs": 0.20967187499999795,
+      "oneShotMs": 0.20391354166666673,
+      "appendWorkloadMs": 0.5958364166666806,
+      "appendLineMs": 1.7599792499999296,
+      "replaceParagraphMs": 0.23234887500001378,
       "lastMode": "chunked",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -43,10 +43,10 @@
       "size": 5000,
       "scenario": "S2",
       "label": "stream ON, cache ON, chunk OFF",
-      "oneShotMs": 0.16200971666666675,
-      "appendWorkloadMs": 0.324510750000068,
-      "appendLineMs": 0.4116047500000377,
-      "replaceParagraphMs": 0.17818212500002062,
+      "oneShotMs": 0.15668750000000006,
+      "appendWorkloadMs": 0.32197591666669234,
+      "appendLineMs": 0.4286357500000264,
+      "replaceParagraphMs": 0.1762135000000029,
       "lastMode": "full",
       "appendHits": 240,
       "chunkInfoOne": null,
@@ -58,10 +58,10 @@
       "size": 5000,
       "scenario": "S3",
       "label": "stream ON, cache ON, chunk ON",
-      "oneShotMs": 0.24061562499999997,
-      "appendWorkloadMs": 0.3450870000000066,
-      "appendLineMs": 0.38866675000014084,
-      "replaceParagraphMs": 0.2281353750000079,
+      "oneShotMs": 0.19456145833333333,
+      "appendWorkloadMs": 0.2865035833333044,
+      "appendLineMs": 0.3649069999999881,
+      "replaceParagraphMs": 0.19387512499999104,
       "lastMode": "chunked",
       "appendHits": 240,
       "chunkInfoOne": {
@@ -83,10 +83,10 @@
       "size": 5000,
       "scenario": "S4",
       "label": "stream OFF, chunk ON",
-      "oneShotMs": 0.19252916666666617,
-      "appendWorkloadMs": 0.5605834166666644,
-      "appendLineMs": 1.5993232499999692,
-      "replaceParagraphMs": 0.19453137499999684,
+      "oneShotMs": 0.18891041666666694,
+      "appendWorkloadMs": 0.5692191666666702,
+      "appendLineMs": 1.5960629999998446,
+      "replaceParagraphMs": 0.19916650000001823,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -108,10 +108,10 @@
       "size": 5000,
       "scenario": "S5",
       "label": "stream OFF, chunk OFF",
-      "oneShotMs": 0.0420493083333336,
-      "appendWorkloadMs": 0.1125836666666847,
-      "appendLineMs": 0.5810517500000572,
-      "replaceParagraphMs": 0.18283849999995994,
+      "oneShotMs": 0.03969096666666682,
+      "appendWorkloadMs": 0.11340975000002611,
+      "appendLineMs": 0.5988642499999628,
+      "replaceParagraphMs": 0.18803125000002296,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -123,10 +123,10 @@
       "size": 5000,
       "scenario": "M1",
       "label": "markdown-it (baseline)",
-      "oneShotMs": 0.19285902500000135,
-      "appendWorkloadMs": 0.6095484166666362,
-      "appendLineMs": 2.1243015000000582,
-      "replaceParagraphMs": 0.21285437499997784,
+      "oneShotMs": 0.18593714999999994,
+      "appendWorkloadMs": 0.5904550000000104,
+      "appendLineMs": 1.7470115000001556,
+      "replaceParagraphMs": 0.2217606249999875,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -138,10 +138,10 @@
       "size": 5000,
       "scenario": "E1",
       "label": "markdown-exit",
-      "oneShotMs": 0.27675451666666695,
-      "appendWorkloadMs": 0.879049000000047,
-      "appendLineMs": 2.487125499999763,
-      "replaceParagraphMs": 0.28992675000000645,
+      "oneShotMs": 0.2538791666666668,
+      "appendWorkloadMs": 0.8065832499999791,
+      "appendLineMs": 2.3889072499999315,
+      "replaceParagraphMs": 0.2953697499999919,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -153,10 +153,10 @@
       "size": 5000,
       "scenario": "OX1",
       "label": "@ox-content/napi (parse only)",
-      "oneShotMs": 0.0383624999999995,
-      "appendWorkloadMs": 0.05809033333330642,
-      "appendLineMs": 0.09186500000015485,
-      "replaceParagraphMs": 0.038437375000029306,
+      "oneShotMs": 0.038092366666666065,
+      "appendWorkloadMs": 0.05764891666666472,
+      "appendLineMs": 0.0878752500001383,
+      "replaceParagraphMs": 0.037682500000016717,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -168,10 +168,10 @@
       "size": 5000,
       "scenario": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
-      "oneShotMs": 0.17151214999999903,
-      "appendWorkloadMs": 0.19044475000002117,
-      "appendLineMs": 0.23140549999970972,
-      "replaceParagraphMs": 0.1695987500000058,
+      "oneShotMs": 0.17714930833333256,
+      "appendWorkloadMs": 0.196318749999989,
+      "appendLineMs": 0.23744750000003023,
+      "replaceParagraphMs": 0.17586462499997424,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -183,10 +183,10 @@
       "size": 5000,
       "scenario": "MM1",
       "label": "micromark (parse only)",
-      "oneShotMs": 4.508016666666666,
-      "appendWorkloadMs": 14.612746416666521,
-      "appendLineMs": 44.11496899999952,
-      "replaceParagraphMs": 4.77862499999992,
+      "oneShotMs": 3.7064951416666645,
+      "appendWorkloadMs": 12.275531083333174,
+      "appendLineMs": 35.79010399999993,
+      "replaceParagraphMs": 4.062161625000044,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -198,10 +198,10 @@
       "size": 5000,
       "scenario": "R1",
       "label": "remark (parse only)",
-      "oneShotMs": 5.9707597250000015,
-      "appendWorkloadMs": 18.162302166666752,
-      "appendLineMs": 54.690688000001956,
-      "replaceParagraphMs": 5.85471874999962,
+      "oneShotMs": 4.739659024999999,
+      "appendWorkloadMs": 16.526173666666637,
+      "appendLineMs": 46.22751274999837,
+      "replaceParagraphMs": 4.772890624999945,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -213,10 +213,10 @@
       "size": 20000,
       "scenario": "S2",
       "label": "stream ON, cache ON, chunk OFF",
-      "oneShotMs": 0.6220784666666683,
-      "appendWorkloadMs": 1.0898415999985445,
-      "appendLineMs": 1.0746448750012405,
-      "replaceParagraphMs": 0.6473924166665104,
+      "oneShotMs": 0.6207527833333188,
+      "appendWorkloadMs": 1.020216800000344,
+      "appendLineMs": 1.2289638750007725,
+      "replaceParagraphMs": 0.6077049166668378,
       "lastMode": "full",
       "appendHits": 149,
       "chunkInfoOne": null,
@@ -228,10 +228,10 @@
       "size": 20000,
       "scenario": "S3",
       "label": "stream ON, cache ON, chunk ON",
-      "oneShotMs": 0.8940229166666843,
-      "appendWorkloadMs": 1.116025200000513,
-      "appendLineMs": 1.2518222500009415,
-      "replaceParagraphMs": 0.8469758333333932,
+      "oneShotMs": 0.7462395833333175,
+      "appendWorkloadMs": 1.0293167999989237,
+      "appendLineMs": 0.9641621250009393,
+      "replaceParagraphMs": 0.7734408333332491,
       "lastMode": "chunked",
       "appendHits": 149,
       "chunkInfoOne": {
@@ -253,10 +253,10 @@
       "size": 20000,
       "scenario": "S4",
       "label": "stream OFF, chunk ON",
-      "oneShotMs": 0.8228833333333265,
-      "appendWorkloadMs": 2.7671750000008615,
-      "appendLineMs": 7.346567625000489,
-      "replaceParagraphMs": 0.7393715833333468,
+      "oneShotMs": 0.7418840333333416,
+      "appendWorkloadMs": 2.565716400000383,
+      "appendLineMs": 7.044614249999995,
+      "replaceParagraphMs": 0.7382153333333008,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -278,10 +278,10 @@
       "size": 20000,
       "scenario": "S5",
       "label": "stream OFF, chunk OFF",
-      "oneShotMs": 0.1373159833333375,
-      "appendWorkloadMs": 0.44865760000102456,
-      "appendLineMs": 2.294630249998818,
-      "replaceParagraphMs": 0.7207534166668665,
+      "oneShotMs": 0.1241777833333496,
+      "appendWorkloadMs": 0.4194995999987441,
+      "appendLineMs": 2.2969998750031664,
+      "replaceParagraphMs": 0.6786871666666533,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -293,10 +293,10 @@
       "size": 20000,
       "scenario": "M1",
       "label": "markdown-it (baseline)",
-      "oneShotMs": 0.7652409666666548,
-      "appendWorkloadMs": 2.636074999998891,
-      "appendLineMs": 7.762182374999384,
-      "replaceParagraphMs": 0.8260417499999069,
+      "oneShotMs": 0.7339326333333399,
+      "appendWorkloadMs": 2.5456168000000616,
+      "appendLineMs": 6.859422874999154,
+      "replaceParagraphMs": 0.7384654166667133,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -308,10 +308,10 @@
       "size": 20000,
       "scenario": "E1",
       "label": "markdown-exit",
-      "oneShotMs": 1.2544472166666614,
-      "appendWorkloadMs": 3.6708329999986744,
-      "appendLineMs": 11.329958374999933,
-      "replaceParagraphMs": 1.106534750000113,
+      "oneShotMs": 0.9919229166666507,
+      "appendWorkloadMs": 3.3713421999986166,
+      "appendLineMs": 9.339130374998831,
+      "replaceParagraphMs": 1.0059896666663615,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -323,10 +323,10 @@
       "size": 20000,
       "scenario": "OX1",
       "label": "@ox-content/napi (parse only)",
-      "oneShotMs": 0.1447604166666679,
-      "appendWorkloadMs": 0.18019199999980628,
-      "appendLineMs": 0.22194799999874704,
-      "replaceParagraphMs": 0.14317708333343643,
+      "oneShotMs": 0.14551250000001043,
+      "appendWorkloadMs": 0.18180819999943196,
+      "appendLineMs": 0.22322424999924806,
+      "replaceParagraphMs": 0.1432673333335212,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -338,10 +338,10 @@
       "size": 20000,
       "scenario": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
-      "oneShotMs": 0.6830034833333533,
-      "appendWorkloadMs": 0.7141745999997511,
-      "appendLineMs": 0.7688962499996705,
-      "replaceParagraphMs": 0.7892814166665024,
+      "oneShotMs": 0.6949159833333397,
+      "appendWorkloadMs": 0.7444163999996818,
+      "appendLineMs": 0.7853278749998935,
+      "replaceParagraphMs": 0.6926944166668061,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -353,10 +353,10 @@
       "size": 20000,
       "scenario": "MM1",
       "label": "micromark (parse only)",
-      "oneShotMs": 21.019384033333335,
-      "appendWorkloadMs": 64.77121659999902,
-      "appendLineMs": 192.04080687499982,
-      "replaceParagraphMs": 24.31180199999987,
+      "oneShotMs": 17.6448993,
+      "appendWorkloadMs": 57.75120060000118,
+      "appendLineMs": 157.49089074999665,
+      "replaceParagraphMs": 17.656274250000024,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -368,10 +368,10 @@
       "size": 20000,
       "scenario": "R1",
       "label": "remark (parse only)",
-      "oneShotMs": 25.418119433333292,
-      "appendWorkloadMs": 81.54601679999469,
-      "appendLineMs": 223.5348384999952,
-      "replaceParagraphMs": 23.991746583333224,
+      "oneShotMs": 23.728399316666643,
+      "appendWorkloadMs": 60.94078279999885,
+      "appendLineMs": 164.18780200000128,
+      "replaceParagraphMs": 18.411343666666653,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -383,10 +383,10 @@
       "size": 20000,
       "scenario": "S1",
       "label": "stream ON, cache OFF, chunk ON",
-      "oneShotMs": 0.774172233333229,
-      "appendWorkloadMs": 2.6213918000052217,
-      "appendLineMs": 7.211338500000238,
-      "replaceParagraphMs": 0.7716355000005326,
+      "oneShotMs": 0.7468277833333559,
+      "appendWorkloadMs": 2.6175837999981013,
+      "appendLineMs": 7.390301750000617,
+      "replaceParagraphMs": 0.7430590833337192,
       "lastMode": "chunked",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -408,10 +408,10 @@
       "size": 50000,
       "scenario": "S3",
       "label": "stream ON, cache ON, chunk ON",
-      "oneShotMs": 1.9346291666666124,
-      "appendWorkloadMs": 2.232011249995594,
-      "appendLineMs": 2.373445666666764,
-      "replaceParagraphMs": 1.9197084000014002,
+      "oneShotMs": 1.871397233333361,
+      "appendWorkloadMs": 2.1580260000018825,
+      "appendLineMs": 2.385707666665742,
+      "replaceParagraphMs": 1.8988664999997127,
       "lastMode": "chunked",
       "appendHits": 146,
       "chunkInfoOne": {
@@ -433,10 +433,10 @@
       "size": 50000,
       "scenario": "S4",
       "label": "stream OFF, chunk ON",
-      "oneShotMs": 1.9524458333333314,
-      "appendWorkloadMs": 6.765354249997472,
-      "appendLineMs": 18.613868833332766,
-      "replaceParagraphMs": 1.9527293000013741,
+      "oneShotMs": 1.8700597333333766,
+      "appendWorkloadMs": 6.612724000001435,
+      "appendLineMs": 17.628061333331665,
+      "replaceParagraphMs": 1.8237247999997637,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -458,10 +458,10 @@
       "size": 50000,
       "scenario": "S5",
       "label": "stream OFF, chunk OFF",
-      "oneShotMs": 0.33060833333341483,
-      "appendWorkloadMs": 1.2360568750027596,
-      "appendLineMs": 3.2580546666625496,
-      "replaceParagraphMs": 1.710866599999281,
+      "oneShotMs": 0.3121569666667104,
+      "appendWorkloadMs": 1.1348646249998637,
+      "appendLineMs": 3.036658833344215,
+      "replaceParagraphMs": 1.6895168999995804,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -473,10 +473,10 @@
       "size": 50000,
       "scenario": "M1",
       "label": "markdown-it (baseline)",
-      "oneShotMs": 2.0274277999999564,
-      "appendWorkloadMs": 6.651145875000111,
-      "appendLineMs": 20.42859766666394,
-      "replaceParagraphMs": 1.9329043000012462,
+      "oneShotMs": 1.8408902999998342,
+      "appendWorkloadMs": 6.418651624996528,
+      "appendLineMs": 17.042547833343026,
+      "replaceParagraphMs": 1.8741290999998454,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -488,10 +488,10 @@
       "size": 50000,
       "scenario": "E1",
       "label": "markdown-exit",
-      "oneShotMs": 2.6818458333335,
-      "appendWorkloadMs": 8.923739624998234,
-      "appendLineMs": 23.856485499995564,
-      "replaceParagraphMs": 2.710108599998785,
+      "oneShotMs": 2.4856180666666963,
+      "appendWorkloadMs": 8.674994750001133,
+      "appendLineMs": 23.405541666675465,
+      "replaceParagraphMs": 2.4528831999989054,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -503,10 +503,10 @@
       "size": 50000,
       "scenario": "OX1",
       "label": "@ox-content/napi (parse only)",
-      "oneShotMs": 0.3888916666667986,
-      "appendWorkloadMs": 0.41470824999851175,
-      "appendLineMs": 0.47377833333909314,
-      "replaceParagraphMs": 0.3631583000009414,
+      "oneShotMs": 0.3874430666665527,
+      "appendWorkloadMs": 0.4308593750010914,
+      "appendLineMs": 0.4731453333370155,
+      "replaceParagraphMs": 0.40195830000084243,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -518,10 +518,10 @@
       "size": 50000,
       "scenario": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
-      "oneShotMs": 1.671337499999936,
-      "appendWorkloadMs": 1.7300103749994378,
-      "appendLineMs": 1.7834248333383584,
-      "replaceParagraphMs": 1.7768958000007844,
+      "oneShotMs": 1.7452625000000503,
+      "appendWorkloadMs": 1.7770417499987161,
+      "appendLineMs": 1.8257986666697736,
+      "replaceParagraphMs": 1.7273289999990085,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -533,10 +533,10 @@
       "size": 50000,
       "scenario": "MM1",
       "label": "micromark (parse only)",
-      "oneShotMs": 48.24749723333322,
-      "appendWorkloadMs": 166.07160962499893,
-      "appendLineMs": 451.4599583333378,
-      "replaceParagraphMs": 48.459837499998685,
+      "oneShotMs": 44.77517500000007,
+      "appendWorkloadMs": 144.33635899999445,
+      "appendLineMs": 395.9105073333303,
+      "replaceParagraphMs": 41.982778899998806,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -548,10 +548,10 @@
       "size": 50000,
       "scenario": "R1",
       "label": "remark (parse only)",
-      "oneShotMs": 71.08934723333344,
-      "appendWorkloadMs": 419.9518023749988,
-      "appendLineMs": 7918.939117999999,
-      "replaceParagraphMs": 116.83897490000237,
+      "oneShotMs": 61.521411099999874,
+      "appendWorkloadMs": 193.52687487500316,
+      "appendLineMs": 519.1968886666593,
+      "replaceParagraphMs": 59.20726239999931,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -563,10 +563,10 @@
       "size": 50000,
       "scenario": "S1",
       "label": "stream ON, cache OFF, chunk ON",
-      "oneShotMs": 2.5539847333333454,
-      "appendWorkloadMs": 7.205984250003894,
-      "appendLineMs": 19.549999833327696,
-      "replaceParagraphMs": 2.2267582999993465,
+      "oneShotMs": 1.9014014000000317,
+      "appendWorkloadMs": 6.602556625002762,
+      "appendLineMs": 17.712270333337074,
+      "replaceParagraphMs": 1.8828291999991051,
       "lastMode": "chunked",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -588,10 +588,10 @@
       "size": 50000,
       "scenario": "S2",
       "label": "stream ON, cache ON, chunk OFF",
-      "oneShotMs": 1.6673125000001163,
-      "appendWorkloadMs": 2.3314064999958646,
-      "appendLineMs": 2.514458333321575,
-      "replaceParagraphMs": 1.6191999000002397,
+      "oneShotMs": 1.5168777666665847,
+      "appendWorkloadMs": 2.161609374998079,
+      "appendLineMs": 2.264575666660676,
+      "replaceParagraphMs": 1.4741458000047714,
       "lastMode": "full",
       "appendHits": 146,
       "chunkInfoOne": null,
@@ -603,10 +603,10 @@
       "size": 100000,
       "scenario": "S4",
       "label": "stream OFF, chunk ON",
-      "oneShotMs": 4.213041687498844,
-      "appendWorkloadMs": 15.199992999992293,
-      "appendLineMs": 39.18729075000738,
-      "replaceParagraphMs": 4.051578125003289,
+      "oneShotMs": 3.8606458124995697,
+      "appendWorkloadMs": 13.242708500006604,
+      "appendLineMs": 36.003427000003285,
+      "replaceParagraphMs": 7.987140750001345,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -628,10 +628,10 @@
       "size": 100000,
       "scenario": "S5",
       "label": "stream OFF, chunk OFF",
-      "oneShotMs": 0.9159974375015736,
-      "appendWorkloadMs": 2.4710138333418095,
-      "appendLineMs": 6.3490727500393405,
-      "replaceParagraphMs": 4.02314062500227,
+      "oneShotMs": 0.7739140624998981,
+      "appendWorkloadMs": 2.1484791666662204,
+      "appendLineMs": 7.802000499988935,
+      "replaceParagraphMs": 3.857489625001108,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -643,10 +643,10 @@
       "size": 100000,
       "scenario": "M1",
       "label": "markdown-it (baseline)",
-      "oneShotMs": 4.3062005624997255,
-      "appendWorkloadMs": 13.108604166661582,
-      "appendLineMs": 36.68926225001633,
-      "replaceParagraphMs": 4.164015499998641,
+      "oneShotMs": 3.770091125000363,
+      "appendWorkloadMs": 12.86240999999427,
+      "appendLineMs": 34.92476975001773,
+      "replaceParagraphMs": 3.6635623749989463,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -658,10 +658,10 @@
       "size": 100000,
       "scenario": "E1",
       "label": "markdown-exit",
-      "oneShotMs": 5.7330390624993015,
-      "appendWorkloadMs": 17.34577083333958,
-      "appendLineMs": 48.24870725002984,
-      "replaceParagraphMs": 5.418177124996873,
+      "oneShotMs": 5.10663281250072,
+      "appendWorkloadMs": 16.99643766667335,
+      "appendLineMs": 47.1901880000114,
+      "replaceParagraphMs": 4.907599249998384,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -673,10 +673,10 @@
       "size": 100000,
       "scenario": "OX1",
       "label": "@ox-content/napi (parse only)",
-      "oneShotMs": 0.7608177500005695,
-      "appendWorkloadMs": 0.8280691666780815,
-      "appendLineMs": 0.8785832499997923,
-      "replaceParagraphMs": 0.6850521250053134,
+      "oneShotMs": 0.7449374999996508,
+      "appendWorkloadMs": 0.8180969999933343,
+      "appendLineMs": 0.8969057499925839,
+      "replaceParagraphMs": 0.7421613749993412,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -688,10 +688,10 @@
       "size": 100000,
       "scenario": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
-      "oneShotMs": 3.3350234374993306,
-      "appendWorkloadMs": 3.4383549999959846,
-      "appendLineMs": 3.4664369999954943,
-      "replaceParagraphMs": 3.2814741250003863,
+      "oneShotMs": 3.4650130624995654,
+      "appendWorkloadMs": 3.536347666643754,
+      "appendLineMs": 3.6542822500159673,
+      "replaceParagraphMs": 3.4675728750025883,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -703,10 +703,10 @@
       "size": 100000,
       "scenario": "MM1",
       "label": "micromark (parse only)",
-      "oneShotMs": 100.20329424999909,
-      "appendWorkloadMs": 368.19895099999366,
-      "appendLineMs": 942.2017079999787,
-      "replaceParagraphMs": 101.54430737500297,
+      "oneShotMs": 89.62707031250011,
+      "appendWorkloadMs": 303.8663055000046,
+      "appendLineMs": 842.9275820000003,
+      "replaceParagraphMs": 93.3315156250028,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -718,10 +718,10 @@
       "size": 100000,
       "scenario": "R1",
       "label": "remark (parse only)",
-      "oneShotMs": 160.83613281249927,
-      "appendWorkloadMs": 522.8777911667033,
-      "appendLineMs": 1337.8575844999723,
-      "replaceParagraphMs": 157.02874487500958,
+      "oneShotMs": 147.01936981249946,
+      "appendWorkloadMs": 447.0783819999973,
+      "appendLineMs": 1182.555676750013,
+      "replaceParagraphMs": 139.89875524999843,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -733,10 +733,10 @@
       "size": 100000,
       "scenario": "S1",
       "label": "stream ON, cache OFF, chunk ON",
-      "oneShotMs": 4.32891143750021,
-      "appendWorkloadMs": 13.583541833334795,
-      "appendLineMs": 36.35220824996213,
-      "replaceParagraphMs": 4.143057250003039,
+      "oneShotMs": 3.9259948124999937,
+      "appendWorkloadMs": 13.32929233332834,
+      "appendLineMs": 36.24178024998764,
+      "replaceParagraphMs": 3.955270875003407,
       "lastMode": "chunked",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -758,10 +758,10 @@
       "size": 100000,
       "scenario": "S2",
       "label": "stream ON, cache ON, chunk OFF",
-      "oneShotMs": 3.6487734375004948,
-      "appendWorkloadMs": 5.834417166644319,
-      "appendLineMs": 5.734478750055132,
-      "replaceParagraphMs": 3.090520875000948,
+      "oneShotMs": 3.1021015624992287,
+      "appendWorkloadMs": 5.158716000010221,
+      "appendLineMs": 4.810114500000054,
+      "replaceParagraphMs": 2.9490103750013077,
       "lastMode": "full",
       "appendHits": 92,
       "chunkInfoOne": null,
@@ -773,10 +773,10 @@
       "size": 100000,
       "scenario": "S3",
       "label": "stream ON, cache ON, chunk ON",
-      "oneShotMs": 4.293278625000312,
-      "appendWorkloadMs": 5.322382166651854,
-      "appendLineMs": 5.263697750029678,
-      "replaceParagraphMs": 3.964734375000262,
+      "oneShotMs": 3.851307312499557,
+      "appendWorkloadMs": 4.530159166667241,
+      "appendLineMs": 4.462698000013916,
+      "replaceParagraphMs": 3.84088037499896,
       "lastMode": "chunked",
       "appendHits": 92,
       "chunkInfoOne": {
@@ -798,10 +798,10 @@
       "size": 200000,
       "scenario": "S5",
       "label": "stream OFF, chunk OFF",
-      "oneShotMs": 2.4130999999993947,
-      "appendWorkloadMs": 5.360344250009803,
-      "appendLineMs": 13.946103499954916,
-      "replaceParagraphMs": 9.453298666669676,
+      "oneShotMs": 1.873574999999255,
+      "appendWorkloadMs": 5.331280500002322,
+      "appendLineMs": 13.198030499999732,
+      "replaceParagraphMs": 9.011555499998698,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -813,10 +813,10 @@
       "size": 200000,
       "scenario": "M1",
       "label": "markdown-it (baseline)",
-      "oneShotMs": 11.186120799998752,
-      "appendWorkloadMs": 30.196208500005014,
-      "appendLineMs": 84.99508274999971,
-      "replaceParagraphMs": 7.726652833327535,
+      "oneShotMs": 8.51262080000015,
+      "appendWorkloadMs": 27.267583249984455,
+      "appendLineMs": 70.11246750000646,
+      "replaceParagraphMs": 7.7448403333328315,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -828,10 +828,10 @@
       "size": 200000,
       "scenario": "E1",
       "label": "markdown-exit",
-      "oneShotMs": 13.244150000001536,
-      "appendWorkloadMs": 37.06101075001061,
-      "appendLineMs": 101.82073950002814,
-      "replaceParagraphMs": 10.78893766666685,
+      "oneShotMs": 11.187316699999792,
+      "appendWorkloadMs": 35.64564550000068,
+      "appendLineMs": 96.14261449999685,
+      "replaceParagraphMs": 10.454562333337282,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -843,10 +843,10 @@
       "size": 200000,
       "scenario": "OX1",
       "label": "@ox-content/napi (parse only)",
-      "oneShotMs": 1.498004199998104,
-      "appendWorkloadMs": 1.7139482500060694,
-      "appendLineMs": 1.7023020000051474,
-      "replaceParagraphMs": 1.4838681666636453,
+      "oneShotMs": 1.460183399998641,
+      "appendWorkloadMs": 1.7063957499995013,
+      "appendLineMs": 1.717467749989737,
+      "replaceParagraphMs": 1.4832776666638288,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -858,10 +858,10 @@
       "size": 200000,
       "scenario": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
-      "oneShotMs": 6.763991699999314,
-      "appendWorkloadMs": 6.764635250008723,
-      "appendLineMs": 7.12817874996108,
-      "replaceParagraphMs": 7.440451333338085,
+      "oneShotMs": 6.913387499999954,
+      "appendWorkloadMs": 7.088686749986664,
+      "appendLineMs": 7.066280250004638,
+      "replaceParagraphMs": 6.822083500002918,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -873,10 +873,10 @@
       "size": 200000,
       "scenario": "MM1",
       "label": "micromark (parse only)",
-      "oneShotMs": 191.13014590000094,
-      "appendWorkloadMs": 664.4601457499957,
-      "appendLineMs": 2463.7754802499985,
-      "replaceParagraphMs": 182.791604500002,
+      "oneShotMs": 178.21368340000043,
+      "appendWorkloadMs": 615.7755210000178,
+      "appendLineMs": 1695.433625750018,
+      "replaceParagraphMs": 198.88612516666763,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -888,10 +888,10 @@
       "size": 200000,
       "scenario": "R1",
       "label": "remark (parse only)",
-      "oneShotMs": 476.3394458999974,
-      "appendWorkloadMs": 2015.800113750025,
-      "appendLineMs": 3688.01870850008,
-      "replaceParagraphMs": 378.8878954999964,
+      "oneShotMs": 363.3741874999978,
+      "appendWorkloadMs": 1092.7171149999776,
+      "appendLineMs": 2957.090510500013,
+      "replaceParagraphMs": 361.93324316666985,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -903,10 +903,10 @@
       "size": 200000,
       "scenario": "S1",
       "label": "stream ON, cache OFF, chunk ON",
-      "oneShotMs": 10.050837499997579,
-      "appendWorkloadMs": 28.564906000028714,
-      "appendLineMs": 76.36579150000762,
-      "replaceParagraphMs": 9.51524999999674,
+      "oneShotMs": 8.101875000001746,
+      "appendWorkloadMs": 27.03661499998998,
+      "appendLineMs": 75.43165599999338,
+      "replaceParagraphMs": 8.101020833331859,
       "lastMode": "chunked",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -928,10 +928,10 @@
       "size": 200000,
       "scenario": "S2",
       "label": "stream ON, cache ON, chunk OFF",
-      "oneShotMs": 7.3377083999977915,
-      "appendWorkloadMs": 10.954791249940172,
-      "appendLineMs": 10.049062249978306,
-      "replaceParagraphMs": 6.9494653333288925,
+      "oneShotMs": 6.668600000001606,
+      "appendWorkloadMs": 10.928707749997557,
+      "appendLineMs": 10.220938999991631,
+      "replaceParagraphMs": 7.062833166666678,
       "lastMode": "full",
       "appendHits": 72,
       "chunkInfoOne": null,
@@ -943,10 +943,10 @@
       "size": 200000,
       "scenario": "S3",
       "label": "stream ON, cache ON, chunk ON",
-      "oneShotMs": 9.336262500000885,
-      "appendWorkloadMs": 9.530021249956917,
-      "appendLineMs": 11.912551749919658,
-      "replaceParagraphMs": 7.716319333344776,
+      "oneShotMs": 8.254370800001197,
+      "appendWorkloadMs": 10.166853999966406,
+      "appendLineMs": 10.441989999977523,
+      "replaceParagraphMs": 8.175638833330595,
       "lastMode": "chunked",
       "appendHits": 72,
       "chunkInfoOne": {
@@ -968,10 +968,10 @@
       "size": 200000,
       "scenario": "S4",
       "label": "stream OFF, chunk ON",
-      "oneShotMs": 9.801774999999907,
-      "appendWorkloadMs": 29.190094499994302,
-      "appendLineMs": 82.56594750002841,
-      "replaceParagraphMs": 7.6081528333403785,
+      "oneShotMs": 8.329783400002635,
+      "appendWorkloadMs": 26.952230249982676,
+      "appendLineMs": 72.22494800001004,
+      "replaceParagraphMs": 7.81154183333274,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -993,10 +993,10 @@
       "size": 500000,
       "scenario": "M1",
       "label": "markdown-it (baseline)",
-      "oneShotMs": 28.24164574999304,
-      "appendWorkloadMs": 76.72737600002438,
-      "appendLineMs": 226.76777050000965,
-      "replaceParagraphMs": 27.702364750017296,
+      "oneShotMs": 23.526302125002985,
+      "appendWorkloadMs": 74.95600199999171,
+      "appendLineMs": 212.03983400001016,
+      "replaceParagraphMs": 20.616103999993356,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -1008,10 +1008,10 @@
       "size": 500000,
       "scenario": "E1",
       "label": "markdown-exit",
-      "oneShotMs": 34.01045850000082,
-      "appendWorkloadMs": 101.99687400006223,
-      "appendLineMs": 286.6354604998778,
-      "replaceParagraphMs": 36.07367700000759,
+      "oneShotMs": 29.97647925000274,
+      "appendWorkloadMs": 104.35571000000346,
+      "appendLineMs": 259.7711030000064,
+      "replaceParagraphMs": 32.16448924999713,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -1023,10 +1023,10 @@
       "size": 500000,
       "scenario": "OX1",
       "label": "@ox-content/napi (parse only)",
-      "oneShotMs": 3.9095519999973476,
-      "appendWorkloadMs": 4.744625999999698,
-      "appendLineMs": 4.598417499975767,
-      "replaceParagraphMs": 3.737364750020788,
+      "oneShotMs": 3.7689323749982577,
+      "appendWorkloadMs": 4.3556249999383,
+      "appendLineMs": 4.696436000027461,
+      "replaceParagraphMs": 3.7374479999925825,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -1038,10 +1038,10 @@
       "size": 500000,
       "scenario": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
-      "oneShotMs": 16.860385375002807,
-      "appendWorkloadMs": 18.4644580000313,
-      "appendLineMs": 18.21031300010509,
-      "replaceParagraphMs": 16.609135499980766,
+      "oneShotMs": 17.167447874999198,
+      "appendWorkloadMs": 18.160332000028575,
+      "appendLineMs": 18.03643749996263,
+      "replaceParagraphMs": 16.9367290000082,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -1053,10 +1053,10 @@
       "size": 500000,
       "scenario": "S1",
       "label": "stream ON, cache OFF, chunk ON",
-      "oneShotMs": 26.905989499995485,
-      "appendWorkloadMs": 76.45020799990743,
-      "appendLineMs": 234.4077924999874,
-      "replaceParagraphMs": 23.743499999996857,
+      "oneShotMs": 24.151114625001355,
+      "appendWorkloadMs": 67.92591699998593,
+      "appendLineMs": 192.33641400000488,
+      "replaceParagraphMs": 21.7977810000084,
       "lastMode": "chunked",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -1078,10 +1078,10 @@
       "size": 500000,
       "scenario": "S2",
       "label": "stream ON, cache ON, chunk OFF",
-      "oneShotMs": 20.47704162500304,
-      "appendWorkloadMs": 35.767458999936935,
-      "appendLineMs": 29.5936675000994,
-      "replaceParagraphMs": 22.446874749992276,
+      "oneShotMs": 21.707437500001106,
+      "appendWorkloadMs": 39.34283300000243,
+      "appendLineMs": 29.618604500006768,
+      "replaceParagraphMs": 19.67567699999927,
       "lastMode": "full",
       "appendHits": 25,
       "chunkInfoOne": null,
@@ -1093,10 +1093,10 @@
       "size": 500000,
       "scenario": "S3",
       "label": "stream ON, cache ON, chunk ON",
-      "oneShotMs": 23.935489625000628,
-      "appendWorkloadMs": 36.45321200002218,
-      "appendLineMs": 29.18895750003867,
-      "replaceParagraphMs": 27.820114250003826,
+      "oneShotMs": 23.543604124999547,
+      "appendWorkloadMs": 29.348166000039782,
+      "appendLineMs": 30.236833999981172,
+      "replaceParagraphMs": 20.932479249990138,
       "lastMode": "chunked",
       "appendHits": 25,
       "chunkInfoOne": {
@@ -1118,10 +1118,10 @@
       "size": 500000,
       "scenario": "S4",
       "label": "stream OFF, chunk ON",
-      "oneShotMs": 25.72459387499839,
-      "appendWorkloadMs": 76.09375,
-      "appendLineMs": 212.5103320000053,
-      "replaceParagraphMs": 29.314416499983054,
+      "oneShotMs": 23.531114750003326,
+      "appendWorkloadMs": 67.63920799997868,
+      "appendLineMs": 191.1282294999255,
+      "replaceParagraphMs": 25.480895500011684,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -1143,10 +1143,10 @@
       "size": 500000,
       "scenario": "S5",
       "label": "stream OFF, chunk OFF",
-      "oneShotMs": 10.188489624997601,
-      "appendWorkloadMs": 17.78329200000735,
-      "appendLineMs": 76.95349999997416,
-      "replaceParagraphMs": 26.234823000006145,
+      "oneShotMs": 6.2662866250029765,
+      "appendWorkloadMs": 14.393373000028078,
+      "appendLineMs": 60.25106249997043,
+      "replaceParagraphMs": 26.946322750001855,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -1158,10 +1158,10 @@
       "size": 1000000,
       "scenario": "E1",
       "label": "markdown-exit",
-      "oneShotMs": 72.8020414999919,
-      "appendWorkloadMs": 221.62160350001068,
-      "appendLineMs": 639.1262695000914,
-      "replaceParagraphMs": 68.50135399997816,
+      "oneShotMs": 65.41622949999874,
+      "appendWorkloadMs": 237.3256040000124,
+      "appendLineMs": 555.5121669999644,
+      "replaceParagraphMs": 66.05110399998375,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -1173,10 +1173,10 @@
       "size": 1000000,
       "scenario": "OX1",
       "label": "@ox-content/napi (parse only)",
-      "oneShotMs": 7.387041500012856,
-      "appendWorkloadMs": 8.491958499973407,
-      "appendLineMs": 8.820708500075852,
-      "replaceParagraphMs": 7.37329150000005,
+      "oneShotMs": 7.406645499999286,
+      "appendWorkloadMs": 8.624146499976632,
+      "appendLineMs": 8.868667499977164,
+      "replaceParagraphMs": 7.404332999998587,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -1188,10 +1188,10 @@
       "size": 1000000,
       "scenario": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
-      "oneShotMs": 33.97112499998184,
-      "appendWorkloadMs": 35.26920799998334,
-      "appendLineMs": 34.065314000006765,
-      "replaceParagraphMs": 35.69814649998443,
+      "oneShotMs": 33.916417000000365,
+      "appendWorkloadMs": 37.36920800000371,
+      "appendLineMs": 37.362165499973344,
+      "replaceParagraphMs": 35.18945849999727,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -1203,10 +1203,10 @@
       "size": 1000000,
       "scenario": "S1",
       "label": "stream ON, cache OFF, chunk ON",
-      "oneShotMs": 52.71818749999511,
-      "appendWorkloadMs": 178.47627049990115,
-      "appendLineMs": 497.36547749998863,
-      "replaceParagraphMs": 52.555896000005305,
+      "oneShotMs": 55.07368750000023,
+      "appendWorkloadMs": 148.2371659999917,
+      "appendLineMs": 439.5543130000151,
+      "replaceParagraphMs": 51.70645850000437,
       "lastMode": "chunked",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -1228,10 +1228,10 @@
       "size": 1000000,
       "scenario": "S2",
       "label": "stream ON, cache ON, chunk OFF",
-      "oneShotMs": 66.78585399998701,
-      "appendWorkloadMs": 86.80856249999488,
-      "appendLineMs": 67.1331254998804,
-      "replaceParagraphMs": 50.900938000006136,
+      "oneShotMs": 52.867687499994645,
+      "appendWorkloadMs": 77.06168699997943,
+      "appendLineMs": 60.01272899995092,
+      "replaceParagraphMs": 49.71922899999481,
       "lastMode": "full",
       "appendHits": 32,
       "chunkInfoOne": null,
@@ -1243,10 +1243,10 @@
       "size": 1000000,
       "scenario": "S3",
       "label": "stream ON, cache ON, chunk ON",
-      "oneShotMs": 58.89081250000163,
-      "appendWorkloadMs": 79.59983349998947,
-      "appendLineMs": 74.16066699987277,
-      "replaceParagraphMs": 57.03841700000339,
+      "oneShotMs": 48.55020850000437,
+      "appendWorkloadMs": 75.6039790000068,
+      "appendLineMs": 60.98770750001131,
+      "replaceParagraphMs": 48.46327099998598,
       "lastMode": "chunked",
       "appendHits": 32,
       "chunkInfoOne": {
@@ -1268,10 +1268,10 @@
       "size": 1000000,
       "scenario": "S4",
       "label": "stream OFF, chunk ON",
-      "oneShotMs": 65.77712500002235,
-      "appendWorkloadMs": 184.30789549995097,
-      "appendLineMs": 487.11154300006456,
-      "replaceParagraphMs": 52.37289599998621,
+      "oneShotMs": 50.74725000000035,
+      "appendWorkloadMs": 151.00993850002124,
+      "appendLineMs": 423.72956350004824,
+      "replaceParagraphMs": 52.02618749999965,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": {
@@ -1293,10 +1293,10 @@
       "size": 1000000,
       "scenario": "S5",
       "label": "stream OFF, chunk OFF",
-      "oneShotMs": 21.68264599997201,
-      "appendWorkloadMs": 57.63977100001648,
-      "appendLineMs": 104.98510350001743,
-      "replaceParagraphMs": 85.08558299997821,
+      "oneShotMs": 15.135146000000532,
+      "appendWorkloadMs": 35.92643799998041,
+      "appendLineMs": 110.70112550002523,
+      "replaceParagraphMs": 63.319666499999585,
       "lastMode": "idle",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -1308,10 +1308,10 @@
       "size": 1000000,
       "scenario": "M1",
       "label": "markdown-it (baseline)",
-      "oneShotMs": 66.50485399999889,
-      "appendWorkloadMs": 297.4026465000352,
-      "appendLineMs": 546.3421280000766,
-      "replaceParagraphMs": 79.8494579999824,
+      "oneShotMs": 62.742270999995526,
+      "appendWorkloadMs": 157.98318749999453,
+      "appendLineMs": 449.8733535000938,
+      "replaceParagraphMs": 53.76939600001788,
       "lastMode": "n/a",
       "appendHits": 0,
       "chunkInfoOne": null,
@@ -1326,224 +1326,224 @@
       "id": "TS",
       "label": "markdown-it-ts (stream+chunk)",
       "type": "ts",
-      "coldMs": 0.29849999997531995,
-      "hotMs": 0.1872291999985464
+      "coldMs": 0.2327919999952428,
+      "hotMs": 0.19117500000284054
     },
     {
       "size": 5000,
       "id": "MD",
       "label": "markdown-it (baseline)",
       "type": "md-original",
-      "coldMs": 0.23166699998546392,
-      "hotMs": 0.20748750000493602
+      "coldMs": 0.21600000001490116,
+      "hotMs": 0.18042090000235475
     },
     {
       "size": 5000,
       "id": "OX",
       "label": "@ox-content/napi (parse only)",
       "type": "ox-content",
-      "coldMs": 0.0408750000060536,
-      "hotMs": 0.03697080000420101
+      "coldMs": 0.05237500002840534,
+      "hotMs": 0.03740000000107102
     },
     {
       "size": 5000,
       "id": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
       "type": "ox-content-json",
-      "coldMs": 0.1974579999805428,
-      "hotMs": 0.1678749999962747
+      "coldMs": 0.22787499998230487,
+      "hotMs": 0.19459170000045561
     },
     {
       "size": 5000,
       "id": "MM",
       "label": "micromark (parse only)",
       "type": "micromark-parse",
-      "coldMs": 4.477790999982972,
-      "hotMs": 4.307041700003902
+      "coldMs": 3.6689170000026934,
+      "hotMs": 3.703324999997858
     },
     {
       "size": 5000,
       "id": "RM",
       "label": "remark (parse only)",
       "type": "remark",
-      "coldMs": 4.5896669999929145,
-      "hotMs": 4.653887499996927
+      "coldMs": 4.4825000000419095,
+      "hotMs": 4.381145899998955
     },
     {
       "size": 5000,
       "id": "EX",
       "label": "markdown-exit",
       "type": "md-exit",
-      "coldMs": 0.7719159999978729,
-      "hotMs": 0.743525000003865
+      "coldMs": 0.7000000000116415,
+      "hotMs": 0.6610665999993216
     },
     {
       "size": 20000,
       "id": "TS",
       "label": "markdown-it-ts (stream+chunk)",
       "type": "ts",
-      "coldMs": 0.8075829999870621,
-      "hotMs": 0.7675791000016033
+      "coldMs": 0.8367500000167638,
+      "hotMs": 0.776662499998929
     },
     {
       "size": 20000,
       "id": "MD",
       "label": "markdown-it (baseline)",
       "type": "md-original",
-      "coldMs": 0.8566250000149012,
-      "hotMs": 0.8741333000012673
+      "coldMs": 0.7979999999515712,
+      "hotMs": 0.7167082999949344
     },
     {
       "size": 20000,
       "id": "OX",
       "label": "@ox-content/napi (parse only)",
       "type": "ox-content",
-      "coldMs": 0.1417910000309348,
-      "hotMs": 0.14199159999843686
+      "coldMs": 0.1449999999604188,
+      "hotMs": 0.15058330000028947
     },
     {
       "size": 20000,
       "id": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
       "type": "ox-content-json",
-      "coldMs": 0.6829589999979362,
-      "hotMs": 0.6597791000036523
+      "coldMs": 0.6869160000351258,
+      "hotMs": 0.716195899999002
     },
     {
       "size": 20000,
       "id": "MM",
       "label": "micromark (parse only)",
       "type": "micromark-parse",
-      "coldMs": 16.394874999998137,
-      "hotMs": 18.354512500000418
+      "coldMs": 14.803916999953799,
+      "hotMs": 15.92859579999931
     },
     {
       "size": 20000,
       "id": "RM",
       "label": "remark (parse only)",
       "type": "remark",
-      "coldMs": 23.727707999991253,
-      "hotMs": 23.324300000001678
+      "coldMs": 18.669166999985464,
+      "hotMs": 19.36170409999904
     },
     {
       "size": 20000,
       "id": "EX",
       "label": "markdown-exit",
       "type": "md-exit",
-      "coldMs": 1.8945420000236481,
-      "hotMs": 1.3872374999977182
+      "coldMs": 1.1618749999906868,
+      "hotMs": 1.1832958000013605
     },
     {
       "size": 50000,
       "id": "TS",
       "label": "markdown-it-ts (stream+chunk)",
       "type": "ts",
-      "coldMs": 1.8795420000096783,
-      "hotMs": 2.1634041999990585
+      "coldMs": 1.9247080000350252,
+      "hotMs": 1.9869208000018261
     },
     {
       "size": 50000,
       "id": "MD",
       "label": "markdown-it (baseline)",
       "type": "md-original",
-      "coldMs": 2.0181250000023283,
-      "hotMs": 2.0315999999991616
+      "coldMs": 1.8101249999599531,
+      "hotMs": 1.8875584000023082
     },
     {
       "size": 50000,
       "id": "OX",
       "label": "@ox-content/napi (parse only)",
       "type": "ox-content",
-      "coldMs": 0.37683299998752773,
-      "hotMs": 0.38642920000129377
+      "coldMs": 0.397709000040777,
+      "hotMs": 0.39929579999879933
     },
     {
       "size": 50000,
       "id": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
       "type": "ox-content-json",
-      "coldMs": 1.6947500000242144,
-      "hotMs": 1.6400832999963313
+      "coldMs": 1.780750000034459,
+      "hotMs": 1.757233300001826
     },
     {
       "size": 50000,
       "id": "MM",
       "label": "micromark (parse only)",
       "type": "micromark-parse",
-      "coldMs": 61.30345899995882,
-      "hotMs": 49.31266249999753
+      "coldMs": 41.75604200002272,
+      "hotMs": 45.12043749999721
     },
     {
       "size": 50000,
       "id": "RM",
       "label": "remark (parse only)",
       "type": "remark",
-      "coldMs": 63.915999999968335,
-      "hotMs": 68.85737090000184
+      "coldMs": 64.29924999998184,
+      "hotMs": 63.53233749999781
     },
     {
       "size": 50000,
       "id": "EX",
       "label": "markdown-exit",
       "type": "md-exit",
-      "coldMs": 3.4235420000040904,
-      "hotMs": 2.874124999996275
+      "coldMs": 2.4565419999998994,
+      "hotMs": 2.5744417000038085
     },
     {
       "size": 100000,
       "id": "TS",
       "label": "markdown-it-ts (stream+chunk)",
       "type": "ts",
-      "coldMs": 3.8120830000261776,
-      "hotMs": 4.684862499998417
+      "coldMs": 3.731625000014901,
+      "hotMs": 3.9540332999953534
     },
     {
       "size": 100000,
       "id": "MD",
       "label": "markdown-it (baseline)",
       "type": "md-original",
-      "coldMs": 4.5445419999887235,
-      "hotMs": 4.900287500000559
+      "coldMs": 3.563666000030935,
+      "hotMs": 3.819049999996787
     },
     {
       "size": 100000,
       "id": "OX",
       "label": "@ox-content/napi (parse only)",
       "type": "ox-content",
-      "coldMs": 0.7884159999666736,
-      "hotMs": 0.8112625000008847
+      "coldMs": 0.8278339999960735,
+      "hotMs": 0.7665417000011076
     },
     {
       "size": 100000,
       "id": "OXJ",
       "label": "@ox-content/napi (parse + JSON.parse)",
       "type": "ox-content-json",
-      "coldMs": 3.265332999988459,
-      "hotMs": 3.4951667000015734
+      "coldMs": 3.5138329999754205,
+      "hotMs": 3.521245799999451
     },
     {
       "size": 100000,
       "id": "MM",
       "label": "micromark (parse only)",
       "type": "micromark-parse",
-      "coldMs": 100.45900000003166,
-      "hotMs": 101.51812919999938
+      "coldMs": 90.48329100001138,
+      "hotMs": 92.72466250000289
     },
     {
       "size": 100000,
       "id": "RM",
       "label": "remark (parse only)",
       "type": "remark",
-      "coldMs": 175.72487499995623,
-      "hotMs": 190.33110829999788
+      "coldMs": 147.98295799997868,
+      "hotMs": 144.6611916999973
     },
     {
       "size": 100000,
       "id": "EX",
       "label": "markdown-exit",
       "type": "md-exit",
-      "coldMs": 5.5922499999869615,
-      "hotMs": 6.190170899999794
+      "coldMs": 6.338292000000365,
+      "hotMs": 5.0663124999962745
     }
   ],
   "renderComparisons": [
@@ -1551,315 +1551,315 @@
       "size": 5000,
       "scenario": "TS_RENDER",
       "label": "markdown-it-ts.render",
-      "renderMs": 0.022834724999847823
+      "renderMs": 0.022772216666392828
     },
     {
       "size": 5000,
       "scenario": "TS_RENDER_ASYNC",
       "label": "markdown-it-ts.renderAsync",
-      "renderMs": 0.018737499999891345
+      "renderMs": 0.019497566666298857
     },
     {
       "size": 5000,
       "scenario": "MD_RENDER",
       "label": "markdown-it.render",
-      "renderMs": 0.2443555583333364
+      "renderMs": 0.22927985833375714
     },
     {
       "size": 5000,
       "scenario": "OX_RENDER",
       "label": "@ox-content/napi",
-      "renderMs": 0.03667465833374687
+      "renderMs": 0.03405000000008537
     },
     {
       "size": 5000,
       "scenario": "MM_RENDER",
       "label": "micromark (CommonMark)",
-      "renderMs": 4.539728475000205
+      "renderMs": 3.9263680583331735
     },
     {
       "size": 5000,
       "scenario": "RM_RENDER",
       "label": "remark+rehype",
-      "renderMs": 5.56144374999955
+      "renderMs": 4.779862150000311
     },
     {
       "size": 5000,
       "scenario": "EX_RENDER",
       "label": "markdown-exit",
-      "renderMs": 0.3146774250000211
+      "renderMs": 0.3055940999998711
     },
     {
       "size": 20000,
       "scenario": "TS_RENDER_ASYNC",
       "label": "markdown-it-ts.renderAsync",
-      "renderMs": 0.0699249999995421
+      "renderMs": 0.07546736666602859
     },
     {
       "size": 20000,
       "scenario": "MD_RENDER",
       "label": "markdown-it.render",
-      "renderMs": 1.0443611000004844
+      "renderMs": 0.9139312500007993
     },
     {
       "size": 20000,
       "scenario": "OX_RENDER",
       "label": "@ox-content/napi",
-      "renderMs": 0.13930070000060368
+      "renderMs": 0.13384653333341703
     },
     {
       "size": 20000,
       "scenario": "MM_RENDER",
       "label": "micromark (CommonMark)",
-      "renderMs": 21.835217350000555
+      "renderMs": 18.497311816666237
     },
     {
       "size": 20000,
       "scenario": "RM_RENDER",
       "label": "remark+rehype",
-      "renderMs": 27.928090266666064
+      "renderMs": 22.836144450000333
     },
     {
       "size": 20000,
       "scenario": "EX_RENDER",
       "label": "markdown-exit",
-      "renderMs": 1.257840983333881
+      "renderMs": 1.1865187500002017
     },
     {
       "size": 20000,
       "scenario": "TS_RENDER",
       "label": "markdown-it-ts.render",
-      "renderMs": 0.06997570000045622
+      "renderMs": 0.07362014999962412
     },
     {
       "size": 50000,
       "scenario": "MD_RENDER",
       "label": "markdown-it.render",
-      "renderMs": 2.5244555333338212
+      "renderMs": 2.3106166666664647
     },
     {
       "size": 50000,
       "scenario": "OX_RENDER",
       "label": "@ox-content/napi",
-      "renderMs": 0.3237930333338833
+      "renderMs": 0.326984699999836
     },
     {
       "size": 50000,
       "scenario": "MM_RENDER",
       "label": "micromark (CommonMark)",
-      "renderMs": 57.91927779999872
+      "renderMs": 52.53538890000006
     },
     {
       "size": 50000,
       "scenario": "RM_RENDER",
       "label": "remark+rehype",
-      "renderMs": 112.98870416666809
+      "renderMs": 69.84590969999941
     },
     {
       "size": 50000,
       "scenario": "EX_RENDER",
       "label": "markdown-exit",
-      "renderMs": 4.943719433333414
+      "renderMs": 3.0596985999999258
     },
     {
       "size": 50000,
       "scenario": "TS_RENDER",
       "label": "markdown-it-ts.render",
-      "renderMs": 0.17143470000009983
+      "renderMs": 0.18030000000144356
     },
     {
       "size": 50000,
       "scenario": "TS_RENDER_ASYNC",
       "label": "markdown-it-ts.renderAsync",
-      "renderMs": 0.17927500000029492
+      "renderMs": 0.1811069333324364
     },
     {
       "size": 100000,
       "scenario": "OX_RENDER",
       "label": "@ox-content/napi",
-      "renderMs": 0.7177995000020019
+      "renderMs": 0.6785937499989814
     },
     {
       "size": 100000,
       "scenario": "MM_RENDER",
       "label": "micromark (CommonMark)",
-      "renderMs": 142.231963562499
+      "renderMs": 111.61969531249997
     },
     {
       "size": 100000,
       "scenario": "RM_RENDER",
       "label": "remark+rehype",
-      "renderMs": 171.8759531249998
+      "renderMs": 165.14547656250215
     },
     {
       "size": 100000,
       "scenario": "EX_RENDER",
       "label": "markdown-exit",
-      "renderMs": 6.2422760624976945
+      "renderMs": 6.180218749999767
     },
     {
       "size": 100000,
       "scenario": "TS_RENDER",
       "label": "markdown-it-ts.render",
-      "renderMs": 0.35014324999792734
+      "renderMs": 0.36273699999946984
     },
     {
       "size": 100000,
       "scenario": "TS_RENDER_ASYNC",
       "label": "markdown-it-ts.renderAsync",
-      "renderMs": 0.3860884999994596
+      "renderMs": 0.3594062499978463
     },
     {
       "size": 100000,
       "scenario": "MD_RENDER",
       "label": "markdown-it.render",
-      "renderMs": 5.322947937496792
+      "renderMs": 4.985023437500786
     },
     {
       "size": 200000,
       "scenario": "MM_RENDER",
       "label": "micromark (CommonMark)",
-      "renderMs": 224.3196958000015
+      "renderMs": 234.3843916999991
     },
     {
       "size": 200000,
       "scenario": "RM_RENDER",
       "label": "remark+rehype",
-      "renderMs": 470.6015958999982
+      "renderMs": 503.2603833000001
     },
     {
       "size": 200000,
       "scenario": "EX_RENDER",
       "label": "markdown-exit",
-      "renderMs": 16.77942500000354
+      "renderMs": 14.060062500002095
     },
     {
       "size": 200000,
       "scenario": "TS_RENDER",
       "label": "markdown-it-ts.render",
-      "renderMs": 0.7582208000007086
+      "renderMs": 0.7113624999998137
     },
     {
       "size": 200000,
       "scenario": "TS_RENDER_ASYNC",
       "label": "markdown-it-ts.renderAsync",
-      "renderMs": 0.6843041000014637
+      "renderMs": 0.7166167000017595
     },
     {
       "size": 200000,
       "scenario": "MD_RENDER",
       "label": "markdown-it.render",
-      "renderMs": 13.283266700000969
+      "renderMs": 11.552804200001992
     },
     {
       "size": 200000,
       "scenario": "OX_RENDER",
       "label": "@ox-content/napi",
-      "renderMs": 1.4934500000032132
+      "renderMs": 1.357929199998034
     },
     {
       "size": 500000,
       "scenario": "TS_RENDER",
       "label": "markdown-it-ts.render",
-      "renderMs": 2.3782501249952475
+      "renderMs": 2.5186666250010603
     },
     {
       "size": 500000,
       "scenario": "TS_RENDER_ASYNC",
       "label": "markdown-it-ts.renderAsync",
-      "renderMs": 2.2867657499955385
+      "renderMs": 2.4494843749998836
     },
     {
       "size": 500000,
       "scenario": "MD_RENDER",
       "label": "markdown-it.render",
-      "renderMs": 38.97081774999242
+      "renderMs": 33.6645886250044
     },
     {
       "size": 500000,
       "scenario": "OX_RENDER",
       "label": "@ox-content/napi",
-      "renderMs": 3.4163436250019004
+      "renderMs": 3.364676999997755
     },
     {
       "size": 500000,
       "scenario": "EX_RENDER",
       "label": "markdown-exit",
-      "renderMs": 46.583140750000894
+      "renderMs": 41.34288012500474
     },
     {
       "size": 1000000,
       "scenario": "TS_RENDER_ASYNC",
       "label": "markdown-it-ts.renderAsync",
-      "renderMs": 5.434687500004657
+      "renderMs": 5.038333499978762
     },
     {
       "size": 1000000,
       "scenario": "MD_RENDER",
       "label": "markdown-it.render",
-      "renderMs": 73.91522900000564
+      "renderMs": 71.00787500001024
     },
     {
       "size": 1000000,
       "scenario": "OX_RENDER",
       "label": "@ox-content/napi",
-      "renderMs": 7.856874999997672
+      "renderMs": 6.6600000000034925
     },
     {
       "size": 1000000,
       "scenario": "EX_RENDER",
       "label": "markdown-exit",
-      "renderMs": 114.29385399998864
+      "renderMs": 84.91481250000652
     },
     {
       "size": 1000000,
       "scenario": "TS_RENDER",
       "label": "markdown-it-ts.render",
-      "renderMs": 5.005354499997338
+      "renderMs": 4.945666999992682
     }
   ],
   "stockAstJsonComparisons": [
     {
       "size": 5000,
-      "tsAstJsonMs": 0.033138541666752036,
-      "oxParseMs": 0.04277083333339154,
-      "oxParseJsonMs": 0.17616666666678307
+      "tsAstJsonMs": 0.02669895833338766,
+      "oxParseMs": 0.03781214999956622,
+      "oxParseJsonMs": 0.1807447916668025
     },
     {
       "size": 20000,
-      "tsAstJsonMs": 0.09852778333394478,
-      "oxParseMs": 0.1466361166666805,
-      "oxParseJsonMs": 0.6904187500001474
+      "tsAstJsonMs": 0.09301249999941016,
+      "oxParseMs": 0.14715486666633903,
+      "oxParseJsonMs": 0.7170492999992955
     },
     {
       "size": 50000,
-      "tsAstJsonMs": 0.2403902666682067,
-      "oxParseMs": 0.44507363333250394,
-      "oxParseJsonMs": 1.921470833333054
+      "tsAstJsonMs": 0.2241472333339819,
+      "oxParseMs": 0.40598333333424913,
+      "oxParseJsonMs": 1.7942208333328986
     },
     {
       "size": 100000,
-      "tsAstJsonMs": 0.6205130000016652,
-      "oxParseMs": 0.84746612500021,
-      "oxParseJsonMs": 3.467919250000705
+      "tsAstJsonMs": 0.44883856250089593,
+      "oxParseMs": 0.7759661249983765,
+      "oxParseJsonMs": 3.557630250001239
     },
     {
       "size": 200000,
-      "tsAstJsonMs": 1.1635000000009312,
-      "oxParseMs": 1.5600207999988924,
-      "oxParseJsonMs": 7.353987500001677
+      "tsAstJsonMs": 0.9625666999956592,
+      "oxParseMs": 1.9215583999990486,
+      "oxParseJsonMs": 7.102612499997486
     },
     {
       "size": 500000,
-      "tsAstJsonMs": 2.3922551249997923,
-      "oxParseMs": 4.3276144999908865,
-      "oxParseJsonMs": 19.121213625003293
+      "tsAstJsonMs": 2.173927125004411,
+      "oxParseMs": 3.7537500000034925,
+      "oxParseJsonMs": 17.670583375002025
     },
     {
       "size": 1000000,
-      "tsAstJsonMs": 8.729125000012573,
-      "oxParseMs": 7.966062499996042,
-      "oxParseJsonMs": 55.97254149999935
+      "tsAstJsonMs": 4.956229000003077,
+      "oxParseMs": 7.445707999984734,
+      "oxParseJsonMs": 34.74593750000349
     }
   ],
   "nativeCorpusComparisons": [
@@ -1876,9 +1876,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 0.06568089999976412,
-        "markdownItMs": 0.2755642333329888,
-        "oxContentMs": 0.04933958333325184,
+        "markdownItTsMs": 0.04799514166613032,
+        "markdownItMs": 0.18564131666644243,
+        "oxContentMs": 0.037511808333511,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -1886,9 +1886,9 @@
         "reason": "stock-subset"
       },
       "render": {
-        "markdownItTsMs": 0.022692016666405836,
-        "markdownItMs": 0.24223438333331918,
-        "oxContentMs": 0.03381598333265477,
+        "markdownItTsMs": 0.022413541666658904,
+        "markdownItMs": 0.23332569166668693,
+        "oxContentMs": 0.033782291666526965,
         "path": "stock-fast",
         "fallbackParsePath": null,
         "outputComparison": {
@@ -1915,9 +1915,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 0.15349651666668554,
-        "markdownItMs": 0.8695229333340346,
-        "oxContentMs": 0.14299931666658572,
+        "markdownItTsMs": 0.12073333333440436,
+        "markdownItMs": 0.7321208166666717,
+        "oxContentMs": 0.14753681666722213,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -1925,9 +1925,9 @@
         "reason": "stock-subset"
       },
       "render": {
-        "markdownItTsMs": 0.07204305000292759,
-        "markdownItMs": 1.14314515000054,
-        "oxContentMs": 0.14239234999986367,
+        "markdownItTsMs": 0.07461666666689173,
+        "markdownItMs": 0.9051645833339231,
+        "oxContentMs": 0.13487083333408617,
         "path": "stock-fast",
         "fallbackParsePath": null,
         "outputComparison": {
@@ -1954,9 +1954,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 0.44004428125481354,
-        "markdownItMs": 2.360605437497725,
-        "oxContentMs": 0.41508721875288757,
+        "markdownItTsMs": 0.3120729062502505,
+        "markdownItMs": 1.8237122499995166,
+        "oxContentMs": 0.3947409062511724,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -1964,9 +1964,9 @@
         "reason": "stock-subset"
       },
       "render": {
-        "markdownItTsMs": 0.1970846249969327,
-        "markdownItMs": 2.5203763124991383,
-        "oxContentMs": 0.3467460937499709,
+        "markdownItTsMs": 0.18359243749910092,
+        "markdownItMs": 2.3264127500005998,
+        "oxContentMs": 0.3314570000002277,
         "path": "stock-fast",
         "fallbackParsePath": null,
         "outputComparison": {
@@ -1993,9 +1993,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 1.070804150000913,
-        "markdownItMs": 5.202566649997607,
-        "oxContentMs": 0.8093354500015266,
+        "markdownItTsMs": 0.7447520499990787,
+        "markdownItMs": 3.8808396000007637,
+        "oxContentMs": 0.7682750499952817,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2003,9 +2003,9 @@
         "reason": "stock-subset"
       },
       "render": {
-        "markdownItTsMs": 0.3461541499942541,
-        "markdownItMs": 5.926160349999554,
-        "oxContentMs": 0.796145850000903,
+        "markdownItTsMs": 0.3662041500007035,
+        "markdownItMs": 4.829164599999785,
+        "oxContentMs": 0.6833854000025894,
         "path": "stock-fast",
         "fallbackParsePath": null,
         "outputComparison": {
@@ -2032,9 +2032,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 1.9779116249846993,
-        "markdownItMs": 14.056890749998274,
-        "oxContentMs": 1.5654114999924786,
+        "markdownItTsMs": 1.1126614999957383,
+        "markdownItMs": 8.161296875005064,
+        "oxContentMs": 1.5174897500037332,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2042,9 +2042,9 @@
         "reason": "stock-subset"
       },
       "render": {
-        "markdownItTsMs": 0.758505249992595,
-        "markdownItMs": 15.820151000007172,
-        "oxContentMs": 1.456083375000162,
+        "markdownItTsMs": 0.7232187500048894,
+        "markdownItMs": 10.456536375000724,
+        "oxContentMs": 1.3677238750024117,
         "path": "stock-fast",
         "fallbackParsePath": null,
         "outputComparison": {
@@ -2071,9 +2071,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 14.543812499963678,
-        "markdownItMs": 53.08166700002039,
-        "oxContentMs": 4.332521000003908,
+        "markdownItTsMs": 4.932270499994047,
+        "markdownItMs": 23.408645999996224,
+        "oxContentMs": 3.776645500009181,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2081,9 +2081,9 @@
         "reason": "stock-subset"
       },
       "render": {
-        "markdownItTsMs": 4.877020500018261,
-        "markdownItMs": 63.42541650001658,
-        "oxContentMs": 3.9923955000122078,
+        "markdownItTsMs": 2.46670799999265,
+        "markdownItMs": 32.58154149999609,
+        "oxContentMs": 3.3444165000109933,
         "path": "stock-fast",
         "fallbackParsePath": null,
         "outputComparison": {
@@ -2110,9 +2110,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 16.863791499985382,
-        "markdownItMs": 99.52968749997672,
-        "oxContentMs": 9.688979499973357,
+        "markdownItTsMs": 14.148083000007318,
+        "markdownItMs": 56.39443749998463,
+        "oxContentMs": 7.38129150000168,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2120,9 +2120,9 @@
         "reason": "stock-subset"
       },
       "render": {
-        "markdownItTsMs": 6.459729499998502,
-        "markdownItMs": 71.53731250000419,
-        "oxContentMs": 6.608208500023466,
+        "markdownItTsMs": 5.0417709999892395,
+        "markdownItMs": 69.68183349998435,
+        "oxContentMs": 6.7068750000034925,
         "path": "stock-fast",
         "fallbackParsePath": null,
         "outputComparison": {
@@ -2149,9 +2149,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 0.2955774249994041,
-        "markdownItMs": 0.29777222500027467,
-        "oxContentMs": 0.055752433333933975,
+        "markdownItTsMs": 0.23135346666676926,
+        "markdownItMs": 0.27986874999963524,
+        "oxContentMs": 0.05288367499985422,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2159,9 +2159,9 @@
         "reason": "default-plain"
       },
       "render": {
-        "markdownItTsMs": 0.2750097250003213,
-        "markdownItMs": 0.3879142416660519,
-        "oxContentMs": 0.05085937500116415,
+        "markdownItTsMs": 0.23668819166632604,
+        "markdownItMs": 0.3363315916668701,
+        "oxContentMs": 0.048393408333261806,
         "path": "token-renderer",
         "fallbackParsePath": "general",
         "outputComparison": {
@@ -2191,9 +2191,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 0.6983083333315638,
-        "markdownItMs": 1.0002284833346493,
-        "oxContentMs": 0.19841111666561725,
+        "markdownItTsMs": 0.6807590333327729,
+        "markdownItMs": 0.99215068333336,
+        "oxContentMs": 0.20408541666693053,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2201,9 +2201,9 @@
         "reason": "default-plain"
       },
       "render": {
-        "markdownItTsMs": 0.9057284833320106,
-        "markdownItMs": 1.3727395833353513,
-        "oxContentMs": 0.18250973333294193,
+        "markdownItTsMs": 0.8276513999997406,
+        "markdownItMs": 1.2684527833325168,
+        "oxContentMs": 0.18600140000053217,
         "path": "token-renderer",
         "fallbackParsePath": "general",
         "outputComparison": {
@@ -2233,9 +2233,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 1.7825195312507276,
-        "markdownItMs": 2.565404937500716,
-        "oxContentMs": 0.4912578437470074,
+        "markdownItTsMs": 1.6707526250011142,
+        "markdownItMs": 2.45898568749908,
+        "oxContentMs": 0.5354244999998627,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2243,9 +2243,9 @@
         "reason": "default-plain"
       },
       "render": {
-        "markdownItTsMs": 2.338992187502299,
-        "markdownItMs": 3.484169281251525,
-        "oxContentMs": 0.43873309375339886,
+        "markdownItTsMs": 2.0484036562484107,
+        "markdownItMs": 3.16137499999968,
+        "oxContentMs": 0.4547005000003992,
         "path": "token-renderer",
         "fallbackParsePath": "general",
         "outputComparison": {
@@ -2275,9 +2275,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 4.822327100008261,
-        "markdownItMs": 5.756652100000065,
-        "oxContentMs": 1.023164600005839,
+        "markdownItTsMs": 3.635097950004274,
+        "markdownItMs": 5.340237499997602,
+        "oxContentMs": 1.029716700001154,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2285,9 +2285,9 @@
         "reason": "default-plain"
       },
       "render": {
-        "markdownItTsMs": 4.834422900003847,
-        "markdownItMs": 7.562112499994692,
-        "oxContentMs": 1.003606250003213,
+        "markdownItTsMs": 4.52093959999911,
+        "markdownItMs": 6.786881250000443,
+        "oxContentMs": 0.9153625000006287,
         "path": "token-renderer",
         "fallbackParsePath": "general",
         "outputComparison": {
@@ -2317,9 +2317,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 10.539937500012456,
-        "markdownItMs": 12.321349000005284,
-        "oxContentMs": 2.0487500000017462,
+        "markdownItTsMs": 8.810598999996728,
+        "markdownItMs": 10.689645749996998,
+        "oxContentMs": 1.9873125000012806,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2327,9 +2327,9 @@
         "reason": "default-large-string"
       },
       "render": {
-        "markdownItTsMs": 13.462005249995855,
-        "markdownItMs": 17.44633862498449,
-        "oxContentMs": 1.957453125010943,
+        "markdownItTsMs": 10.892151000000013,
+        "markdownItMs": 14.096239625003363,
+        "oxContentMs": 1.8089843749985448,
         "path": "token-renderer",
         "fallbackParsePath": "full-chunk",
         "outputComparison": {
@@ -2359,9 +2359,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 0.07551770833379123,
-        "markdownItMs": 0.15471770833343423,
-        "oxContentMs": 0.025813549999535702,
+        "markdownItTsMs": 0.07543437499989522,
+        "markdownItMs": 0.1243465250003889,
+        "oxContentMs": 0.02691458333332169,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2369,9 +2369,9 @@
         "reason": "default-plain"
       },
       "render": {
-        "markdownItTsMs": 0.08789270000027803,
-        "markdownItMs": 0.15405625000033374,
-        "oxContentMs": 0.019073608333322528,
+        "markdownItTsMs": 0.08979930000011033,
+        "markdownItMs": 0.14520209166657877,
+        "oxContentMs": 0.01966770833338766,
         "path": "token-renderer",
         "fallbackParsePath": "general",
         "outputComparison": {
@@ -2401,9 +2401,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 0.08229340416680012,
-        "markdownItMs": 0.16066944583387038,
-        "oxContentMs": 0.02771458333348467,
+        "markdownItTsMs": 0.07624080000023241,
+        "markdownItMs": 0.13600815833342494,
+        "oxContentMs": 0.026410587500140536,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2411,9 +2411,9 @@
         "reason": "default-plain"
       },
       "render": {
-        "markdownItTsMs": 0.09827673749969108,
-        "markdownItMs": 0.17126944166666364,
-        "oxContentMs": 0.02177309166630342,
+        "markdownItTsMs": 0.0941020791666233,
+        "markdownItMs": 0.15925937083302416,
+        "oxContentMs": 0.021855212499940536,
         "path": "token-renderer",
         "fallbackParsePath": "general",
         "outputComparison": {
@@ -2443,9 +2443,9 @@
         "orderPolicy": "rotate-each-sample"
       },
       "parse": {
-        "markdownItTsMs": 0.024796700000297277,
-        "markdownItMs": 0.035851045833260285,
-        "oxContentMs": 0.007507637499656994,
+        "markdownItTsMs": 0.022958158333494794,
+        "markdownItMs": 0.03466215416653237,
+        "oxContentMs": 0.007910241666832008,
         "markdownItTsOutput": "mutable markdown-it-compatible Token[]",
         "oxContentOutput": "object containing an mdast JSON string",
         "equivalentOutput": false,
@@ -2453,9 +2453,9 @@
         "reason": "default-plain"
       },
       "render": {
-        "markdownItTsMs": 0.03087083333278618,
-        "markdownItMs": 0.04559392499989674,
-        "oxContentMs": 0.006878820833420226,
+        "markdownItTsMs": 0.028337675000026746,
+        "markdownItMs": 0.04261215416651491,
+        "oxContentMs": 0.007129683333187132,
         "path": "token-renderer",
         "fallbackParsePath": "general",
         "outputComparison": {
