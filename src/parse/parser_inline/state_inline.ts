@@ -9,6 +9,24 @@ export interface LinkLabelCache {
   ends?: Map<number, number>
 }
 
+// Emoji and other characters above U+FFFF take two code units. Read both, so that
+// they can be recognized as symbols. A broken pair is read as U+FFFD.
+function joinSurrogates(high: number, low: number): number {
+  return (high & 0xFC00) === 0xD800 && (low & 0xFC00) === 0xDC00
+    ? 0x10000 + ((high - 0xD800) << 10) + (low - 0xDC00)
+    : 0xFFFD
+}
+
+function codePointBefore(src: ParseSource, pos: number): number {
+  const code = src.charCodeAt(pos - 1)
+  return (code & 0xF800) === 0xD800 ? joinSurrogates(src.charCodeAt(pos - 2), code) : code
+}
+
+function codePointFrom(src: ParseSource, pos: number): number {
+  const code = src.charCodeAt(pos)
+  return (code & 0xF800) === 0xD800 ? joinSurrogates(code, src.charCodeAt(pos + 1)) : code
+}
+
 /**
  * StateInline - state object for inline parser
  */
@@ -131,8 +149,8 @@ export class StateInline {
       pos++
 
     const count = pos - start
-    const lastChar = start > 0 ? src.charCodeAt(start - 1) : 0x20
-    const nextChar = pos < posMax ? src.charCodeAt(pos) : 0x20
+    const lastChar = start > 0 ? codePointBefore(src, start) : 0x20
+    const nextChar = pos < posMax ? codePointFrom(src, pos) : 0x20
 
     const isLastWhiteSpace = isWhiteSpace(lastChar)
     const isNextWhiteSpace = isWhiteSpace(nextChar)

@@ -113,7 +113,7 @@ export function isPunctCode(ch: number): boolean {
   if (cached !== undefined)
     return cached
 
-  const value = isPunctChar(String.fromCharCode(ch))
+  const value = isPunctChar(fromCodePoint(ch))
   PUNCT_CHAR_CACHE.set(ch, value)
   return value
 }
