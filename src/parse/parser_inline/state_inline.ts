@@ -2,6 +2,13 @@ import type { ParseSource } from '../source'
 import { Token } from '../../common/token'
 import { isPunctCode, isWhiteSpace } from '../../common/utils'
 
+export interface LinkLabelCache {
+  src: ParseSource
+  max: number
+  nextClose: number
+  ends?: Map<number, number>
+}
+
 /**
  * StateInline - state object for inline parser
  */
@@ -24,6 +31,7 @@ export class StateInline {
   public backticksScanned: boolean
   public linkLevel: number
   public linkLabelNoCloseFrom: number
+  public linkLabelCache?: LinkLabelCache
   public maxNesting: number
 
   constructor(src: ParseSource, md: any, env: any, outTokens: Token[]) {

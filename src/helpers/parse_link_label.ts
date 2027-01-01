@@ -1,6 +1,16 @@
+import type { LinkLabelCache } from '../parse/parser_inline/state_inline'
+
 const FALLBACK_TO_INLINE_SCAN = -2
 
-function scanPlainLinkLabel(src: string, start: number, max: number, disableNested?: boolean): number {
+function scanPlainLinkLabel(cache: LinkLabelCache, start: number, disableNested?: boolean): number {
+  const { src, max } = cache
+  let openers: number[] | undefined
+  if (disableNested) {
+    const end = cache.ends?.get(start)
+    if (end !== undefined)
+      return end
+  }
+
   let level = 1
   let pos = start + 1
 
@@ -11,10 +21,11 @@ function scanPlainLinkLabel(src: string, start: number, max: number, disableNest
       level--
       if (level === 0)
         return pos
-      if (disableNested) {
+      if (openers && cache.ends) {
+        cache.ends.set(openers.pop()!, pos)
         const next = pos + 1 < max ? src.charCodeAt(pos + 1) : 0
         if (next === 0x28 /* ( */ || next === 0x5B /* [ */)
-          return FALLBACK_TO_INLINE_SCAN
+          break
       }
       pos++
       continue
@@ -27,13 +38,18 @@ function scanPlainLinkLabel(src: string, start: number, max: number, disableNest
 
     // These constructs can legally contain `]` before the label closes.
     if (marker === 0x60 /* ` */ || marker === 0x3C /* < */)
-      return FALLBACK_TO_INLINE_SCAN
+      break
 
     // Images need the inline scanner to preserve nested-link rules.
     if (marker === 0x21 /* ! */ && pos + 1 < max && src.charCodeAt(pos + 1) === 0x5B /* [ */)
-      return FALLBACK_TO_INLINE_SCAN
+      break
 
     if (marker === 0x5B /* [ */) {
+      if (disableNested) {
+        cache.ends ??= new Map()
+        openers ??= []
+        openers.push(pos)
+      }
       level++
       pos++
       continue
@@ -42,7 +58,13 @@ function scanPlainLinkLabel(src: string, start: number, max: number, disableNest
     pos++
   }
 
-  return -1
+  // Cache only the plain scan result. Inline rules still run in their original context.
+  const result = pos < max ? FALLBACK_TO_INLINE_SCAN : -1
+  if (openers && cache.ends) {
+    for (const opener of openers)
+      cache.ends.set(opener, result)
+  }
+  return result
 }
 
 export function parseLinkLabel(state: any, start: number, disableNested?: boolean): number {
@@ -58,13 +80,22 @@ export function parseLinkLabel(state: any, start: number, disableNested?: boolea
   if (noCloseFrom >= 0 && start + 1 >= noCloseFrom)
     return -1
 
-  const nextClose = src.indexOf(']', start + 1)
-  if (nextClose < 0 || nextClose >= max) {
-    state.linkLabelNoCloseFrom = start + 1
-    return -1
+  let cache = state.linkLabelCache
+  if (!cache || cache.src !== src || cache.max !== max) {
+    cache = { src, max, nextClose: -1 }
+    state.linkLabelCache = cache
   }
 
-  const fastLabelEnd = scanPlainLinkLabel(src, start, max, disableNested)
+  if (cache.nextClose <= start) {
+    const nextClose = src.indexOf(']', start + 1)
+    if (nextClose < 0 || nextClose >= max) {
+      state.linkLabelNoCloseFrom = start + 1
+      return -1
+    }
+    cache.nextClose = nextClose
+  }
+
+  const fastLabelEnd = scanPlainLinkLabel(cache, start, disableNested)
   if (fastLabelEnd !== FALLBACK_TO_INLINE_SCAN)
     return fastLabelEnd
 
