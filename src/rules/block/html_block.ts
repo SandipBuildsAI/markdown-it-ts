@@ -13,7 +13,7 @@ const HTML_SEQUENCES: [RegExp, RegExp, boolean][] = [
   [/^<(script|pre|style|textarea)(?=(\s|>|$))/i, /<\/(script|pre|style|textarea)>/i, true],
   [/^<!--/, /-->/, true],
   [/^<\?/, /\?>/, true],
-  [/^<![A-Z]/, />/, true],
+  [/^<![A-Z]/i, />/, true],
   [/^<!\[CDATA\[/, /\]\]>/, true],
   [new RegExp(`^</?(${HTML_BLOCKS.join('|')})(?=(\\s|/?>|$))`, 'i'), /^$/, true],
   [new RegExp(`${HTML_OPEN_CLOSE_TAG_RE.source}\\s*$`), /^$/, false],
@@ -50,11 +50,16 @@ export function html_block(state: StateBlock, startLine: number, endLine: number
 
   let nextLine = startLine + 1
 
+  // Only the last two types end at a blank line. Comments, `<pre>` and the others
+  // go on until their closing sequence.
+  const endsOnBlankLine = HTML_SEQUENCES[i][1].test('')
+
   // If we are here - we detected HTML block.
   // Let's roll down till block end.
   if (!HTML_SEQUENCES[i][1].test(lineText)) {
     for (; nextLine < endLine; nextLine++) {
-      if (state.sCount[nextLine] < state.blkIndent)
+      // In a list item, a blank line has less indent than the item.
+      if (state.sCount[nextLine] < state.blkIndent && (endsOnBlankLine || !state.isEmpty(nextLine)))
         break
 
       pos = state.bMarks[nextLine] + state.tShift[nextLine]
