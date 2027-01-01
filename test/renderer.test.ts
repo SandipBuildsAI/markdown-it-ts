@@ -90,4 +90,21 @@ describe('renderer', () => {
     const html = await md.renderAsync('```txt\nhello\n```')
     expect(html).toContain('<mark>hello')
   })
+
+  it('keeps inline code in the alt text of an image', async () => {
+    const md = markdownIt()
+    const cases: Array<[string, string]> = [
+      ['![The `npm install` output](/a.png)', 'The npm install output'],
+      ['![`npm`](/a.png)', 'npm'],
+      ['![*Run* [`npm i`](/docs) ![`x`](/b.png)](/a.png)', 'Run npm i x'],
+      ['![A `<b title="x">` tag](/a.png)', 'A &lt;b title=&quot;x&quot;&gt; tag'],
+    ]
+
+    for (const [source, alt] of cases) {
+      const html = `<p><img src="/a.png" alt="${alt}"></p>\n`
+
+      expect(md.render(source)).toBe(html)
+      expect(await md.renderAsync(source)).toBe(html)
+    }
+  })
 })

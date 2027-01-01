@@ -995,6 +995,7 @@ export class Renderer {
       switch (token.type) {
         case 'text':
         case 'text_special':
+        case 'code_inline':
           output += token.content
           break
         case 'image':
