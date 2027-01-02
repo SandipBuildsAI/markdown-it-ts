@@ -2,7 +2,8 @@ import type { LinkLabelCache } from '../parse/parser_inline/state_inline'
 
 const FALLBACK_TO_INLINE_SCAN = -2
 
-function scanPlainLinkLabel(cache: LinkLabelCache, start: number, disableNested?: boolean): number {
+// Only valid for the built-in inline rules: a plugin can add syntax that contains brackets.
+function scanPlainLinkLabel(cache: LinkLabelCache, start: number, disableNested: boolean, hasReferences: boolean): number {
   const { src, max } = cache
   let openers: number[] | undefined
   if (disableNested) {
@@ -24,7 +25,8 @@ function scanPlainLinkLabel(cache: LinkLabelCache, start: number, disableNested?
       if (openers && cache.ends) {
         cache.ends.set(openers.pop()!, pos)
         const next = pos + 1 < max ? src.charCodeAt(pos + 1) : 0
-        if (next === 0x28 /* ( */ || next === 0x5B /* [ */)
+        // `[foo]` can be a reference link, and a link can't contain another link.
+        if (hasReferences || next === 0x28 /* ( */ || next === 0x5B /* [ */)
           break
       }
       pos++
@@ -95,9 +97,11 @@ export function parseLinkLabel(state: any, start: number, disableNested?: boolea
     cache.nextClose = nextClose
   }
 
-  const fastLabelEnd = scanPlainLinkLabel(cache, start, disableNested)
-  if (fastLabelEnd !== FALLBACK_TO_INLINE_SCAN)
-    return fastLabelEnd
+  if (state.md.inline.isDefaultRuleset()) {
+    const fastLabelEnd = scanPlainLinkLabel(cache, start, !!disableNested, !!state.env?.references)
+    if (fastLabelEnd !== FALLBACK_TO_INLINE_SCAN)
+      return fastLabelEnd
+  }
 
   state.pos = start + 1
 
